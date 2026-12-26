@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 1511f34a561b164f873ea8bc1811c77dc24de584. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit cb0c01f23a40bbe08fc8472f9218ae7cbe1cb863. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "DroidDeck-iOS",
@@ -15,6 +15,38 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "a68b729888470d9ddf70433e064cfa63f66a0b1b",
+          "date": "2026-12-26T17:16:46Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-a68b729888470d9ddf70433e064cfa63f66a0b1b-01ce3c171a00.ipa",
+          "size": 5392031,
+          "buildVersion": "153",
+          "sha256": "01ce3c171a003bf2438f89755f2f940d012cf989a3d9e453ce8e87de8e68b6fd"
+        },
+        {
+          "version": "96d694c9059359a3ae0dbb43c912d4f5fc44c754",
+          "date": "2026-12-26T17:09:49Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-96d694c9059359a3ae0dbb43c912d4f5fc44c754-b300b6713488.ipa",
+          "size": 5430468,
+          "buildVersion": "150",
+          "sha256": "b300b67134887d2f05d2237471a3596dbb877c87289b91d0be492b7f8a5059a4"
+        },
+        {
+          "version": "5f282fec16a952279fe1225dcfd9916f917a3aa0",
+          "date": "2026-12-26T16:58:51Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-5f282fec16a952279fe1225dcfd9916f917a3aa0-e6269e9e1818.ipa",
+          "size": 5429818,
+          "buildVersion": "149",
+          "sha256": "e6269e9e181807344e25ee30ff46fdac34536d6d8ffb9df9e67ac112894b3970"
+        },
+        {
+          "version": "8b07e0fa0b60939f2bdc37299deea17029f1fe99",
+          "date": "2026-12-26T16:39:43Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8b07e0fa0b60939f2bdc37299deea17029f1fe99-af0731e78877.ipa",
+          "size": 5429397,
+          "buildVersion": "148",
+          "sha256": "af0731e78877ed41aa49f14f4f73939cd04142e1079a62c3bba14623551bc812"
+        },
         {
           "version": "5933202050ac8b99ec15b7869c0964a8a08b94a8",
           "date": "2026-12-26T16:10:31Z",
@@ -3346,6 +3378,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.gamestream.app-608e7f3ddb54.png",
       "category": "Games",
       "versions": [
+        {
+          "version": "ios-beta-20261226-1652-9a27dbf",
+          "date": "2026-12-26T16:54:26Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261226-1652-9a27dbf/Arcveil-unsigned.ipa",
+          "size": 35893797,
+          "buildVersion": "1061",
+          "sha256": "289dd34ad2b5558186d516e447381eb6e49d61a6c364e79039f7031433d483ef"
+        },
         {
           "version": "ios-beta-20261226-1113-cf86f4f",
           "date": "2026-12-26T11:24:44Z",
@@ -17206,6 +17246,14 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "v0.1.3-alpha.8",
+          "date": "2026-12-26T17:25:18Z",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.8/iDeck-0.1.3-alpha.8-build793.ipa",
+          "size": 173289418,
+          "buildVersion": "793",
+          "sha256": "50547094c1651f83c237225eaba35c21db481f500255b4ffe6d6765b9de674ea"
+        },
+        {
           "version": "v0.1.3-alpha.7",
           "date": "2026-12-26T05:26:54Z",
           "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.7/iDeck-0.1.3-alpha.7-build791.ipa",
@@ -27992,6 +28040,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.nuvio.media-ae4da6ce2738.png",
       "category": "Movies",
       "versions": [
+        {
+          "version": "a0c3c417f9e158f8077fb9f2a5c59a0d9829d6ca",
+          "date": "2026-12-26T15:15:40Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-a0c3c417f9e158f8077fb9f2a5c59a0d9829d6ca-cf0c13b991c1.ipa",
+          "size": 93687418,
+          "buildVersion": "170",
+          "sha256": "cf0c13b991c192448de33012e1a5d2ec32b87660195425e29f333dd30ac09047"
+        },
         {
           "version": "1.1.0-beta.11",
           "date": "2026-12-25T05:16:45Z",
