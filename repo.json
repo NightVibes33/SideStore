@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 2ebaf2f20a04a63d250ebb4f40598f114c46b80b. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 7de85a4ee80cf6e334c2ebb8bed9dc50e03a80b1. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "Spider-Man-3-for-iOS",
@@ -82,6 +82,30 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "24d475931adc26174fb4356df12c57c154c3bd3f",
+          "date": "2026-12-26T21:25:27Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-24d475931adc26174fb4356df12c57c154c3bd3f-84184371ad4f.ipa",
+          "size": 5451671,
+          "buildVersion": "170",
+          "sha256": "84184371ad4f253f0550707684e08fe32680c678ef720608b58d87d5ff9a4800"
+        },
+        {
+          "version": "2529ec31c184023ddc0984d3851c9711325cf6a9",
+          "date": "2026-12-26T21:16:39Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2529ec31c184023ddc0984d3851c9711325cf6a9-2f99b701c9d9.ipa",
+          "size": 5451735,
+          "buildVersion": "169",
+          "sha256": "2f99b701c9d98016c548c29fa7fe93279d7427406af67432005f01338c7523c8"
+        },
+        {
+          "version": "73cb36afff05967a8b7bccb0f356802e3f39c270",
+          "date": "2026-12-26T20:53:02Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-73cb36afff05967a8b7bccb0f356802e3f39c270-f2dc695a6264.ipa",
+          "size": 5450005,
+          "buildVersion": "168",
+          "sha256": "f2dc695a62649577b22d35264862a69711098cae328e9c22b431336df04bd9d5"
+        },
         {
           "version": "799f8be486b3393915cc913342f753f44eadc0d5",
           "date": "2026-12-26T20:17:40Z",
