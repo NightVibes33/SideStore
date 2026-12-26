@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 97de82ae31171e7325eadff69926c7653b0f42b9. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 2ebaf2f20a04a63d250ebb4f40598f114c46b80b. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "Spider-Man-3-for-iOS",
@@ -82,6 +82,30 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "799f8be486b3393915cc913342f753f44eadc0d5",
+          "date": "2026-12-26T20:17:40Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-799f8be486b3393915cc913342f753f44eadc0d5-0183e1e6693e.ipa",
+          "size": 5448985,
+          "buildVersion": "167",
+          "sha256": "0183e1e6693ef72960be423092d5b94baeb59e4478137a001d71480bf6416186"
+        },
+        {
+          "version": "6df6179ea0f0e58fa87b9dc709ef31937f7a024b",
+          "date": "2026-12-26T20:02:33Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-6df6179ea0f0e58fa87b9dc709ef31937f7a024b-be6a4642f291.ipa",
+          "size": 5446800,
+          "buildVersion": "166",
+          "sha256": "be6a4642f2912cd0cbaa31e380d1adc638e6ce54c3a95472bb71237efc78084a"
+        },
+        {
+          "version": "f363421d0c1d57a8a88f41a4e0628649f387598b",
+          "date": "2026-12-26T19:48:48Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f363421d0c1d57a8a88f41a4e0628649f387598b-13a14830d271.ipa",
+          "size": 5443487,
+          "buildVersion": "165",
+          "sha256": "13a14830d271cfee6df4b2883efb453bd8f7308dedaef22c5e0b823cd4798f89"
+        },
         {
           "version": "eb4cfa1fe76b4efc8e0f4592640351fea98197e5",
           "date": "2026-12-26T19:25:52Z",
@@ -1136,6 +1160,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "v1.4.3-build325",
+          "date": "2026-12-26T20:45:57Z",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.3-build325/ALink-Apps-Plus-1.4.3-build325.ipa",
+          "size": 580167337,
+          "buildVersion": "325",
+          "sha256": "5f3b364d37c2227a00305135fb68bebe6e2d6e3640eb8c168300b8e1ac9c5c63"
+        },
         {
           "version": "v1.4.2-build324",
           "date": "2026-12-26T12:23:40Z",
