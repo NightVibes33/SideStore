@@ -4,8 +4,75 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 9066ff63e58af46abf9a0fdb802fad95e2765f47. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 97de82ae31171e7325eadff69926c7653b0f42b9. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
+    {
+      "name": "Spider-Man-3-for-iOS",
+      "bundleIdentifier": "dev.sm3.probe",
+      "developerName": "b4ttycre4se",
+      "localizedDescription": "GitHub project request: b4ttycre4se/Spider-Man-3-for-iOS.",
+      "subtitle": "GitHub project request: b4ttycre4se/Spider-Man-3-for-iOS.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.sm3.probe-00314d830aff.png",
+      "category": "Ports",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-24T02:38:01Z",
+          "downloadURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases/download/v1.0/Spider-Man.3.ipa",
+          "size": 25936757,
+          "localizedDescription": "The first public release of the unofficial native iPhone port of **Spider-Man 3** (Xbox 360). No game files are included.",
+          "buildVersion": "219",
+          "sha256": "00314d830affa90ad780d3a85d60e0e2eb7bc014abe05409cd72c10398aaba8e"
+        }
+      ]
+    },
+    {
+      "name": "ePhone",
+      "bundleIdentifier": "com.ephone.app",
+      "developerName": "ePhone-ios",
+      "localizedDescription": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.",
+      "subtitle": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ephone.app-3d8700d89426.png",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "v2.2.6-build.73",
+          "date": "2026-12-26T19:27:52Z",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
+          "size": 63169606,
+          "buildVersion": "73",
+          "sha256": "ee7ef8e3be1b3159e2c7a7dc0fd055bbebe95597d4494f4952b367cb77743a8d"
+        },
+        {
+          "version": "2.2.6",
+          "date": "2026-12-26T17:44:45Z",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
+          "size": 63145861,
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.6, build 73.",
+          "buildVersion": "73",
+          "sha256": "3d8700d894260a9663b24f26d7e13b82de66580ea261fb9de742d3ece6c9d2ba"
+        }
+      ]
+    },
+    {
+      "name": "lara-f2",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "Ping-2o",
+      "localizedDescription": "For iOS 27.0 - 27.2.1",
+      "subtitle": "For iOS 27.0 - 27.2.1",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.roooot.lara-1da01a2bab34.png",
+      "category": "Exploit",
+      "versions": [
+        {
+          "version": "1.0.11",
+          "date": "2026-12-26T18:17:41Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/nightly/lara.ipa",
+          "size": 7504857,
+          "buildVersion": "12",
+          "sha256": "1da01a2bab346b07c8a710210aef1c8d12be728ea56f4f86d473ede3aa22c1d2"
+        }
+      ]
+    },
     {
       "name": "DroidDeck-iOS",
       "bundleIdentifier": "com.droiddeck.ios",
@@ -15,6 +82,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "eb4cfa1fe76b4efc8e0f4592640351fea98197e5",
+          "date": "2026-12-26T19:25:52Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-eb4cfa1fe76b4efc8e0f4592640351fea98197e5-145e56f0c45e.ipa",
+          "size": 5441883,
+          "buildVersion": "164",
+          "sha256": "145e56f0c45ece5d6dcb773c0261c2d525ddf93178228d7154d1a394909cfc81"
+        },
+        {
+          "version": "2055fe92bc5eaf376f7d21424de241339105a122",
+          "date": "2026-12-26T18:58:03Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2055fe92bc5eaf376f7d21424de241339105a122-23f040cdeff3.ipa",
+          "size": 5440023,
+          "buildVersion": "162",
+          "sha256": "23f040cdeff320bd7127308c7c7d515782526858c977f656f2a42a52a6e98d8b"
+        },
         {
           "version": "8b9af9eb9f16cc3e29f6d223afa0d2dd19a0630d",
           "date": "2026-12-26T18:29:22Z",
@@ -4976,8 +5059,8 @@
       "name": "NXHorizon",
       "bundleIdentifier": "com.cesargarza.nxhorizon",
       "developerName": "CesarGarza55",
-      "localizedDescription": "",
-      "subtitle": "",
+      "localizedDescription": "NX Horizon is an experimental iOS frontend for Nintendo Switch game ports with LiveContainer integration. Recreates the authentic Horizon OS console UI, gamepad navigation, and direct-boot game launching.",
+      "subtitle": "Nintendo Switch Horizon OS Frontend",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.cesargarza.nxhorizon-c7e20067192a.png",
       "category": "EMU",
       "versions": [
@@ -5013,7 +5096,8 @@
           "buildVersion": "1",
           "sha256": "92ebf1a9dca0873d8233ccb44e6d09e506ff98c5e7aad645dd59fc5ad5b72675"
         }
-      ]
+      ],
+      "descriptionSource": "https://github.com/CesarGarza55/NXHorizon"
     },
     {
       "name": "Hinoki",
@@ -13887,41 +13971,6 @@
           "sha256": "a617d0562769e0a5a46a103b2b8df3eb1de513271c0daf99caa4ad24925a252d"
         }
       ]
-    },
-    {
-      "name": "lara",
-      "bundleIdentifier": "com.roooot.lara",
-      "developerName": "rooootdev",
-      "localizedDescription": "iOS Toolbox using the DarkSword kexploit. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.roooot.lara-449173643ae6.png",
-      "category": "Exploit",
-      "versions": [
-        {
-          "version": "0.2",
-          "date": "2026-09-25T21:21:54Z",
-          "downloadURL": "https://github.com/rooootdev/lara/releases/download/nightly/lara.ipa",
-          "size": 6928809,
-          "buildVersion": "Release",
-          "sha256": "449173643ae67c926886c5320a279d8829603228c4085cef49af2f2db1d67869"
-        },
-        {
-          "version": "879e3fae0822776d1f75f91d9f2d1aee505f339e",
-          "date": "2026-09-25T21:20:47Z",
-          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/lara-nightly-449173643ae6.ipa",
-          "size": 6928809,
-          "buildVersion": "Release",
-          "sha256": "449173643ae67c926886c5320a279d8829603228c4085cef49af2f2db1d67869"
-        },
-        {
-          "version": "0.1",
-          "date": "2026-05-01T18:30:04Z",
-          "downloadURL": "https://github.com/rooootdev/lara/releases/download/0.1/lara_v0.1.ipa",
-          "size": 5972209,
-          "buildVersion": "Release",
-          "sha256": "04e8617357d6cefae25e91e10341fa496b4178ec074e1ceb66fa4d4a8ab62ff9"
-        }
-      ],
-      "descriptionSource": "https://github.com/rooootdev/lara"
     },
     {
       "name": "GetMoreRam",
