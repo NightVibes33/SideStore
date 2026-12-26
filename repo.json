@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 7de85a4ee80cf6e334c2ebb8bed9dc50e03a80b1. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit c38a521fc2140228876c094e985ef690d34a8cab. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "Spider-Man-3-for-iOS",
@@ -82,6 +82,30 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "e24840f46fa31f44a5c9e1e011a0f9a26c8a47e7",
+          "date": "2026-12-26T22:22:27Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-e24840f46fa31f44a5c9e1e011a0f9a26c8a47e7-b8cde9dad640.ipa",
+          "size": 5454116,
+          "buildVersion": "173",
+          "sha256": "b8cde9dad6406c587b8829eeb214a3789c0b9da378d7bebec23772a794b34c1c"
+        },
+        {
+          "version": "6a32eb0859c26a40c8c9c886bc7013f3359b910c",
+          "date": "2026-12-26T22:12:42Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-6a32eb0859c26a40c8c9c886bc7013f3359b910c-e566274dfcc1.ipa",
+          "size": 5454184,
+          "buildVersion": "172",
+          "sha256": "e566274dfcc192a31c504cce92aadb48f5489d5e546868da501c2c9e4c2abc49"
+        },
+        {
+          "version": "1c714012aa3e3b7a787aff4871f8a197791661df",
+          "date": "2026-12-26T21:50:55Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-1c714012aa3e3b7a787aff4871f8a197791661df-5e34c7f1839d.ipa",
+          "size": 5453027,
+          "buildVersion": "171",
+          "sha256": "5e34c7f1839d70e137b155066022b3c8bd52637cb5c7f335a58c79f52f9dd911"
+        },
         {
           "version": "24d475931adc26174fb4356df12c57c154c3bd3f",
           "date": "2026-12-26T21:25:27Z",
@@ -582,6 +606,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.akylas.cardwallet-d4b6fda9a180.png",
       "category": "Tools",
       "versions": [
+        {
+          "version": "com.akylas.documentscanner/ios/alpha/2.00.4/95",
+          "date": "2026-12-26T22:14:10Z",
+          "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.documentscanner/ios/alpha/2.00.4/95/nsdocumentscanner.ipa",
+          "size": 28426725,
+          "buildVersion": "95",
+          "sha256": "f0097983aeb143f4590ff79d9c22db12e25d2b49a5a9691e0b4d83e3ef4e3c8a"
+        },
+        {
+          "version": "com.akylas.cardwallet/ios/alpha/2.00.4/74",
+          "date": "2026-12-26T21:53:29Z",
+          "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.4/74/nsdocumentscanner.ipa",
+          "size": 30746891,
+          "buildVersion": "74",
+          "sha256": "55cb033649f570d03f6062525f55485bd0120cdbd88a1f925564c9e09e3fac14"
+        },
         {
           "version": "2.00.3",
           "date": "2026-12-09T13:04:22Z",
@@ -26770,6 +26810,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "v0.3.19",
+          "date": "2026-12-26T22:30:52Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
+          "size": 437829083,
+          "buildVersion": "319",
+          "sha256": "9a9fe8d870c0207148cbb59c0a7c5c34cf8f0eb70f018c8b9153d5bff4ff4d38"
+        },
         {
           "version": "e40b7287d752ec107ab38551107dfafc8c2a661e",
           "date": "2026-12-26T18:05:22Z",
