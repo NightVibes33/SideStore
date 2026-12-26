@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit c259808bc327921396ef91d8dcfd001edf9beb26. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit b584db5402c9ff162822b56db951e422bbba2867. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "DroidDeck-iOS",
@@ -15,6 +15,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "12304702ac4e486f59090e1a47656472e25a46c9",
+          "date": "2026-12-26T15:11:34Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-12304702ac4e486f59090e1a47656472e25a46c9-f56279aec8b7.ipa",
+          "size": 5422464,
+          "buildVersion": "135",
+          "sha256": "f56279aec8b740b3c6641778375ce7d9b838a82c7177055ce6207982df7a01c6"
+        },
+        {
+          "version": "8c9b9d213db56bc11e30d21c9c6151dbbc00572b",
+          "date": "2026-12-26T14:30:24Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8c9b9d213db56bc11e30d21c9c6151dbbc00572b-c4f5d1fae428.ipa",
+          "size": 5419567,
+          "buildVersion": "134",
+          "sha256": "c4f5d1fae428a50bcb2e4484d82172887678529ca60a8ae58f237c33d05201a5"
+        },
         {
           "version": "615ebeae4c7b5c854fb7d6d3936d3f729f064f35",
           "date": "2026-12-26T14:19:53Z",
@@ -284,6 +300,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.akylas.weather-643e3e54c4c8.png",
       "category": "Tools",
       "versions": [
+        {
+          "version": "ios/alpha/3.03.3/174",
+          "date": "2026-12-26T14:53:53Z",
+          "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.3/174/ossweather.ipa",
+          "size": 27430793,
+          "buildVersion": "174",
+          "sha256": "642ba39b69244ebcd5719866d2ada047ad75781dc0cd28e38acba5c317f1b74f"
+        },
         {
           "version": "3.03.1",
           "date": "2026-12-14T21:40:33Z",
@@ -1129,6 +1153,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "v1.8.1",
+          "date": "2026-12-26T14:47:29Z",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.1/iLoaderX.ipa",
+          "size": 26926827,
+          "buildVersion": "102",
+          "sha256": "495b627689ff2101484057ea5bd3c03084c7d51d6bcbe91a37ab665969c16fd2"
+        },
         {
           "version": "e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6",
           "date": "2026-12-26T12:17:34Z",
@@ -26521,6 +26553,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "8d10ecd9ecd9d4fcb03d9385f0b26bae61625e2d",
+          "date": "2026-12-26T15:08:02Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-8d10ecd9ecd9d4fcb03d9385f0b26bae61625e2d-41cb4968ab48.ipa",
+          "size": 288282264,
+          "buildVersion": "313",
+          "sha256": "41cb4968ab48ae4d21ee5bdfcd1ffd3acf1f9b8a08e93c6d11172f9cc4d73cf4"
+        },
+        {
+          "version": "a8b717a7a80aceef60f6f86160bac1b107f90648",
+          "date": "2026-12-26T14:19:17Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-a8b717a7a80aceef60f6f86160bac1b107f90648-3372ce45f321.ipa",
+          "size": 288282307,
+          "buildVersion": "313",
+          "sha256": "3372ce45f321e7470869be7cb320f46cff4e5869e93cde1ca8ecfe35b163d3ca"
+        },
         {
           "version": "a0a94fea375fed88535dce200149818344ee1283",
           "date": "2026-12-26T08:33:59Z",
