@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit c38a521fc2140228876c094e985ef690d34a8cab. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 0859dcde2212363090855c9276fd7484b63bbdf8. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "Spider-Man-3-for-iOS",
@@ -82,6 +82,30 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "8cdb054e8e85baac63ad4e53838f6b2311ef2b37",
+          "date": "2026-12-26T23:30:07Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8cdb054e8e85baac63ad4e53838f6b2311ef2b37-0a6a496134ca.ipa",
+          "size": 5456346,
+          "buildVersion": "177",
+          "sha256": "0a6a496134ca72e8d477190bb878a5bdde645bd586cdb567d73684d02609484a"
+        },
+        {
+          "version": "bf0e453a01787711d4c372199215a7b7ce277265",
+          "date": "2026-12-26T23:07:56Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-bf0e453a01787711d4c372199215a7b7ce277265-c38bc0a02294.ipa",
+          "size": 5455624,
+          "buildVersion": "175",
+          "sha256": "c38bc0a022944d6f732e9188baf9caf89cfae86c801e7089b2a2c1b6378ac252"
+        },
+        {
+          "version": "f64e6e061c32c54dec5fe95517bbbc91ad2740d1",
+          "date": "2026-12-26T22:40:00Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f64e6e061c32c54dec5fe95517bbbc91ad2740d1-63a9c336a89c.ipa",
+          "size": 5454905,
+          "buildVersion": "174",
+          "sha256": "63a9c336a89c96f284116edadea9a62edbccf37caf91dbe07ec0263652bfdd8e"
+        },
         {
           "version": "e24840f46fa31f44a5c9e1e011a0f9a26c8a47e7",
           "date": "2026-12-26T22:22:27Z",
@@ -28241,6 +28265,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.nuvio.media-ae4da6ce2738.png",
       "category": "Movies",
       "versions": [
+        {
+          "version": "1.1.0-beta.12",
+          "date": "2026-12-26T22:55:02Z",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.12/nuvio-1.1.0-beta.12-full-release.ipa",
+          "size": 93687418,
+          "buildVersion": "170",
+          "sha256": "cf0c13b991c192448de33012e1a5d2ec32b87660195425e29f333dd30ac09047"
+        },
         {
           "version": "a0c3c417f9e158f8077fb9f2a5c59a0d9829d6ca",
           "date": "2026-12-26T15:15:40Z",
