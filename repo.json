@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 9cfb3361584889ea30b04ddbb27696ebbe2fa7f0. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit ab5d43191514a29cdba7da80e009a01cb7893f23. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -122,6 +122,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "722f8b5b21b2d1d97af1ac3bb7b817b7e3f74d4b",
+          "date": "2026-12-27T04:16:16Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-722f8b5b21b2d1d97af1ac3bb7b817b7e3f74d4b-fc295602a4f3.ipa",
+          "size": 5490482,
+          "buildVersion": "193",
+          "sha256": "fc295602a4f3565974e701402583a14f7ec47e89d7f09682c4324fdeb5a85623"
+        },
+        {
+          "version": "d5aa0c345404c2f7044b533df7e43259f8982ee3",
+          "date": "2026-12-27T03:37:36Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d5aa0c345404c2f7044b533df7e43259f8982ee3-fa4d7f7b44fb.ipa",
+          "size": 5486740,
+          "buildVersion": "192",
+          "sha256": "fa4d7f7b44fb74496705b44d6b5d6a742570da8b17b0d51a762133761a74d82e"
+        },
         {
           "version": "263891619cb6bef0f505e45a6315ed6b26e64535",
           "date": "2026-12-27T03:21:06Z",
@@ -1384,6 +1400,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "v1.4.4-build332",
+          "date": "2026-12-27T04:33:06Z",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
+          "size": 580236864,
+          "buildVersion": "332",
+          "sha256": "b92ee32ad22720bd23775175e5053ef4340296759b63e87fbc0615ac872a9d0a"
+        },
         {
           "version": "v1.4.3-build325",
           "date": "2026-12-26T20:45:57Z",
@@ -3702,6 +3726,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.kamui.escape-015ebb367cfb.png",
       "category": "Exploit",
       "versions": [
+        {
+          "version": "5-icon-dock",
+          "date": "2026-12-27T04:04:00Z",
+          "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/5-icon-dock/Gester.ipa",
+          "size": 1355601,
+          "buildVersion": "1",
+          "sha256": "9f9ea496356089f6036a6b690b10a36c4df85bbde4728263ff9b41651c3083df"
+        },
         {
           "version": "v3",
           "date": "2026-12-26T06:53:33Z",
@@ -19197,6 +19229,14 @@
       "category": "Social",
       "versions": [
         {
+          "version": "cca1335579b9b2cec91234ecca589c95ea5db8e6",
+          "date": "2026-12-27T04:04:07Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-cca1335579b9b2cec91234ecca589c95ea5db8e6-7bd5edb5870f.ipa",
+          "size": 25142048,
+          "buildVersion": "5723",
+          "sha256": "7bd5edb5870ffd71432901a84eed8fe075ac529b66376d67d3c14698cdeb4639"
+        },
+        {
           "version": "2.2.2-pre",
           "date": "2026-12-26T10:47:21Z",
           "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
@@ -29669,6 +29709,14 @@
         ]
       },
       "versions": [
+        {
+          "version": "release-v2.4.9-build-12718",
+          "date": "2026-12-27T03:53:54Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.9-build-12718-e30551593c1e.ipa",
+          "size": 54092252,
+          "buildVersion": "12718",
+          "sha256": "e30551593c1e367b35c819bd40a95d52604a555d01ca538d3d117974361cbf88"
+        },
         {
           "version": "release-v2.4.8-build-12689",
           "date": "2026-12-26T05:52:37Z",
