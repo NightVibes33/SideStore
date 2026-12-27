@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit ab5d43191514a29cdba7da80e009a01cb7893f23. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 945a616687f4adc7cfff665524977b00f11b0c58. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -104,6 +104,22 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "v1.0.13",
+          "date": "2026-12-27T05:27:04Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.13/lara-f2.ipa",
+          "size": 6192945,
+          "buildVersion": "14",
+          "sha256": "fa8216e888de5aed6079451a6dd8383b8b9f3ca05561288d063a56deac8f64a4"
+        },
+        {
+          "version": "v1.0.12",
+          "date": "2026-12-27T05:04:21Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.12/lara-f2.ipa",
+          "size": 6192150,
+          "buildVersion": "13",
+          "sha256": "fec456a9d216d8c2a86677e31dfa7fd2dc173117192c58fae18ee743325f1572"
+        },
+        {
           "version": "1.0.11",
           "date": "2026-12-26T18:17:41Z",
           "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/nightly/lara.ipa",
@@ -122,6 +138,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "f3e9bf1fec80c534419fd3576270816fa76aef1c",
+          "date": "2026-12-27T05:12:47Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f3e9bf1fec80c534419fd3576270816fa76aef1c-a20165350bbe.ipa",
+          "size": 5500076,
+          "buildVersion": "195",
+          "sha256": "a20165350bbe120dc5792237c6a002291261aa608dd64f6261db038cceec407c"
+        },
+        {
+          "version": "91d2a94161bc22fba1f2341c13889cc8a462cdaa",
+          "date": "2026-12-27T04:42:10Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-91d2a94161bc22fba1f2341c13889cc8a462cdaa-1c69ce713f17.ipa",
+          "size": 5492597,
+          "buildVersion": "194",
+          "sha256": "1c69ce713f1759bef3f2a77fd1132328ac502ae59decb9b6cde48e9eacac5649"
+        },
         {
           "version": "722f8b5b21b2d1d97af1ac3bb7b817b7e3f74d4b",
           "date": "2026-12-27T04:16:16Z",
@@ -670,6 +702,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.xenith.app-35d4e4087aad.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "emulators-v0.3.4",
+          "date": "2026-12-27T04:55:36Z",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.4/Xenith-Emulators-Only.ipa",
+          "size": 403209567,
+          "buildVersion": "127",
+          "sha256": "eb0222eb84749e922608c568abb27ac024c025d772d2ba4780d04d78217886ec"
+        },
         {
           "version": "emulators-v0.3.2",
           "date": "2026-12-25T20:28:42Z",
@@ -19229,6 +19269,14 @@
       "category": "Social",
       "versions": [
         {
+          "version": "3a69534d47a8de9519c533aa2248136d412f5dce",
+          "date": "2026-12-27T05:01:12Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-3a69534d47a8de9519c533aa2248136d412f5dce-9ab1f0f9bfa5.ipa",
+          "size": 25142443,
+          "buildVersion": "5725",
+          "sha256": "9ab1f0f9bfa5ba3d86ad660416562c5d5d29baa0ea1d38a1b03313800fd8c910"
+        },
+        {
           "version": "cca1335579b9b2cec91234ecca589c95ea5db8e6",
           "date": "2026-12-27T04:04:07Z",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-cca1335579b9b2cec91234ecca589c95ea5db8e6-7bd5edb5870f.ipa",
@@ -27027,6 +27075,22 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "d849f5cfa2c3523fc0fd9b75fc653f521cb30b19",
+          "date": "2026-12-27T04:41:03Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-d849f5cfa2c3523fc0fd9b75fc653f521cb30b19-686bbc3edc0f.ipa",
+          "size": 290528986,
+          "buildVersion": "323",
+          "sha256": "686bbc3edc0fc7e83fd59a44ba390828c8626bf44dce74e3317dd39afbbb2b60"
+        },
+        {
+          "version": "a66bd436c9668df5d7dcc76d738d5d62b1bdcbbb",
+          "date": "2026-12-27T04:13:57Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-a66bd436c9668df5d7dcc76d738d5d62b1bdcbbb-8bd3fc5ef24d.ipa",
+          "size": 290528907,
+          "buildVersion": "323",
+          "sha256": "8bd3fc5ef24dc76e4b3434f8bd192573a1b7dc8661c102fa8be8ac6b768413d1"
+        },
+        {
           "version": "v0.3.23",
           "date": "2026-12-27T03:29:03Z",
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
@@ -28873,6 +28937,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.husk.app-b5d3d9d51f94.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "3.5",
+          "date": "2026-12-27T05:00:57Z",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
+          "size": 316417852,
+          "buildVersion": "150",
+          "sha256": "a3ba370ffd921393c5d60bb2ad0344d654534325b1e1346e4e25bd979d0c266b"
+        },
         {
           "version": "3.4",
           "date": "2026-11-05T03:33:53Z",
