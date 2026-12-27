@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 4cab748c9e9589346fc7bd203c271025bb7279bf. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 1c1635581b71159a469413e9c5a30a924d98e03c. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -507,11 +507,11 @@
       "versions": [
         {
           "version": "v2.2.6-build.73",
-          "date": "2026-12-27T14:37:39Z",
+          "date": "2026-12-27T16:09:40Z",
           "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
-          "size": 63169606,
+          "size": 63177941,
           "buildVersion": "73",
-          "sha256": "b7270a3fad72165504260f4a14911781c59d08e377e5a7cc1be13973280c6ebe"
+          "sha256": "f2cf1bb9675dbfc1b227998ad352f775c9800d461a3e043788244496707f4ffd"
         },
         {
           "version": "2.2.6",
@@ -720,6 +720,30 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "5a732ca644f65b0a22d751663d3030a573b1c8c1",
+          "date": "2026-12-27T16:03:48Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-5a732ca644f65b0a22d751663d3030a573b1c8c1-8e4af2e8bd94.ipa",
+          "size": 5392030,
+          "buildVersion": "243",
+          "sha256": "8e4af2e8bd94ba9919520e40f59bd3d5d9f607bc6715ef31ffecc922564d203d"
+        },
+        {
+          "version": "4a8e373bd5cc809a0cffdcc759d3a4b4bc798d5c",
+          "date": "2026-12-27T15:53:28Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4a8e373bd5cc809a0cffdcc759d3a4b4bc798d5c-cd377d6d42b6.ipa",
+          "size": 5392030,
+          "buildVersion": "242",
+          "sha256": "cd377d6d42b6b7bbed0e28c19ab48411da786e474fdf9d431787edaa23d8aefa"
+        },
+        {
+          "version": "51cdfcb85ca17aaee1cf0121bb41462523bda21f",
+          "date": "2026-12-27T15:46:25Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-51cdfcb85ca17aaee1cf0121bb41462523bda21f-0a1de6ee23ba.ipa",
+          "size": 5392031,
+          "buildVersion": "241",
+          "sha256": "0a1de6ee23ba76c5281fbd8ac754701e2e216c59cf6637e24c92a2705d362708"
+        },
         {
           "version": "382fc84ab3e20c0d7cd3b605412cf1b0dbc4857b",
           "date": "2026-12-27T15:12:31Z",
@@ -1820,6 +1844,54 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "7890bb5203b53b77df8c6bb3dd9b2ebbb23c102e",
+          "date": "2026-12-27T16:32:06Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-7890bb5203b53b77df8c6bb3dd9b2ebbb23c102e-512ec9c486a1.ipa",
+          "size": 10404005,
+          "buildVersion": "1",
+          "sha256": "512ec9c486a1a92b5d3492fb59b7afefa26bcc441fef8aec472d95ccbc9b02c4"
+        },
+        {
+          "version": "67ea7f42ff34c548007f3f0a79a7e7d167262086",
+          "date": "2026-12-27T16:20:44Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-67ea7f42ff34c548007f3f0a79a7e7d167262086-950cb8849113.ipa",
+          "size": 10406369,
+          "buildVersion": "1",
+          "sha256": "950cb8849113ceae1973f1264093b002fe547e9f640d82090ad7449f205377cf"
+        },
+        {
+          "version": "24a709f2f4b70aa0afe4e0438bff952efecf09b7",
+          "date": "2026-12-27T16:13:08Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-24a709f2f4b70aa0afe4e0438bff952efecf09b7-1634f1e69297.ipa",
+          "size": 10401242,
+          "buildVersion": "1",
+          "sha256": "1634f1e69297049072e2673cbe52aa1d2cee090c16c0786b26a168704d2e35dd"
+        },
+        {
+          "version": "fc1888272f5176259bdf35b0694ef63a3942d316",
+          "date": "2026-12-27T16:02:36Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-fc1888272f5176259bdf35b0694ef63a3942d316-cc77fab32a86.ipa",
+          "size": 10401272,
+          "buildVersion": "1",
+          "sha256": "cc77fab32a86806f2bf67bfbd119d323f9eb0528c81824b1e002f012ff97d5af"
+        },
+        {
+          "version": "ff3aa2a66a032d2e7e26528b16dde3ed03d8a2a9",
+          "date": "2026-12-27T15:55:48Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ff3aa2a66a032d2e7e26528b16dde3ed03d8a2a9-56c0c93aa504.ipa",
+          "size": 10401273,
+          "buildVersion": "1",
+          "sha256": "56c0c93aa5041477916cdef21dcf399a0842757c0fa404d41aa16f83cfb41c9d"
+        },
+        {
+          "version": "db686588ca6803500732d8475d2d4fb691642443",
+          "date": "2026-12-27T15:46:20Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-db686588ca6803500732d8475d2d4fb691642443-a60be56968f3.ipa",
+          "size": 10401271,
+          "buildVersion": "1",
+          "sha256": "a60be56968f3d279788441a2c9542543938e4db12cff0417619066ff84933b83"
+        },
         {
           "version": "43be1601ea2b7c8534d62a0b21f25ea85f956d71",
           "date": "2026-12-27T15:27:51Z",
@@ -9823,6 +9895,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/cz.kolbi.wqfiles-31baa49aa716.png",
       "category": "Exploit",
       "versions": [
+        {
+          "version": "v0.9.94",
+          "date": "2026-12-27T15:44:10Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+          "size": 4429123,
+          "buildVersion": "163",
+          "sha256": "b3c331800829c81fc09d4e453878c91ff2ed198006dc55b06fa91b532cb87d37"
+        },
         {
           "version": "v0.9.93",
           "date": "2026-12-25T22:20:46Z",
@@ -27335,6 +27415,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.emexlabs.nyxian-295fd286aa0e.png",
       "category": "Tools",
       "versions": [
+        {
+          "version": "273a8b05ff2c7a79a4efcb942c5a9b2142d74557",
+          "date": "2026-12-27T10:08:04Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-emexlabs-nyxian-c609773b-273a8b05ff2c7a79a4efcb942c5a9b2142d74557-1e51a368c41b.ipa",
+          "size": 132629820,
+          "buildVersion": "20261227.2.RELEASE",
+          "sha256": "1e51a368c41bba7fba8803ced5f4d595d8e1853fbedb6beda2acd23ad81a57b3"
+        },
         {
           "version": "d53b32d305aea4e42c1ef531e5014d37726e22a1",
           "date": "2026-12-26T07:56:16Z",
