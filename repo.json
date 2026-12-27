@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 98393a3eafcd72ba70cde8ed1478ef357f720968. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit b759415822d05dbe2e8289bf037794b660c6ef54. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -338,6 +338,46 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "8a24f26fd2d535a7286d42947bb03a7d3d65613c",
+          "date": "2026-12-27T22:19:54Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8a24f26fd2d535a7286d42947bb03a7d3d65613c-326c791a2681.ipa",
+          "size": 5394011,
+          "buildVersion": "297",
+          "sha256": "326c791a268190c1dfbf0cb10a10d5fc69d9522a8389e79bf8436f65ef7851c8"
+        },
+        {
+          "version": "844af7bcad463275fae2ad996cb1a553a7b2b88d",
+          "date": "2026-12-27T22:14:31Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-844af7bcad463275fae2ad996cb1a553a7b2b88d-f8abf48ee2e8.ipa",
+          "size": 5394246,
+          "buildVersion": "296",
+          "sha256": "f8abf48ee2e83656eee347f8eed1e6b5b0e235751b57ddddd7e7b45aac05af26"
+        },
+        {
+          "version": "77c5f0b34ea1cb08935cbb62a658cf7657193c4b",
+          "date": "2026-12-27T21:47:49Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-77c5f0b34ea1cb08935cbb62a658cf7657193c4b-d3986de9d821.ipa",
+          "size": 5394007,
+          "buildVersion": "293",
+          "sha256": "d3986de9d8212cb765294885fb308ebcd4146c4fc2941174930240918d737ec0"
+        },
+        {
+          "version": "3d1eddd26e4e3b15f2efcbfb89c2078f99738c84",
+          "date": "2026-12-27T21:36:54Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-3d1eddd26e4e3b15f2efcbfb89c2078f99738c84-f1d4bae9fe06.ipa",
+          "size": 5394011,
+          "buildVersion": "292",
+          "sha256": "f1d4bae9fe066adae71141b3c28f603ce7a9b849c339a9ef6de3e39adcfb4ece"
+        },
+        {
+          "version": "58e075d1520173b26c60022e1846b9b157b32c0c",
+          "date": "2026-12-27T21:32:02Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-58e075d1520173b26c60022e1846b9b157b32c0c-93347ca529a7.ipa",
+          "size": 5394705,
+          "buildVersion": "291",
+          "sha256": "93347ca529a7264e4204cd3c70d32aca6db876e41d9ebc3a42bd07b532ffd57b"
+        },
         {
           "version": "9ad34675862fbc354292c3aab3faf53dcbe22ea9",
           "date": "2026-12-27T21:25:56Z",
@@ -1614,6 +1654,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "534db9ed9f98c31525a912b77de0a6e27979b899",
+          "date": "2026-12-27T21:43:28Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-534db9ed9f98c31525a912b77de0a6e27979b899-37c37fc968bb.ipa",
+          "size": 10457594,
+          "buildVersion": "4",
+          "sha256": "37c37fc968bb1a33a2c089e29fa9ee54158b01b5f4ca84bcca48587696e58ffa"
+        },
         {
           "version": "fa48a1980acd0fc30a47c84dbfa94be5b4169aa4",
           "date": "2026-12-27T21:26:49Z",
@@ -5153,6 +5201,12 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ligg.animeflow-47213718dd97.png",
       "category": "Movies",
       "versions": [
+        {
+          "version": "2.8.2",
+          "date": "2026-12-27T14:50:43Z",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa",
+          "size": 40144782
+        },
         {
           "version": "2.8.1",
           "date": "2026-12-18T04:09:18Z",
@@ -17504,6 +17558,12 @@
       "category": "Sideloading",
       "versions": [
         {
+          "version": "3.7.6",
+          "date": "2026-12-27T00:00:00Z",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.6-35.ipa",
+          "size": 36009820
+        },
+        {
           "version": "3.7.5",
           "date": "2026-12-23T00:00:00Z",
           "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.5-34.ipa",
@@ -21813,6 +21873,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.google.ios.youtube-5b4570509eae.png",
       "category": "Social",
       "versions": [
+        {
+          "version": "v1.3.2",
+          "date": "2026-12-27T21:40:24Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+          "size": 147025223,
+          "buildVersion": "21.51.1",
+          "sha256": "3a038a13928421021c571a1e4c1e43b12c289c6891425f1c627feea4d6cca67c"
+        },
+        {
+          "version": "v1.3.2",
+          "date": "2026-12-27T21:40:24Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa",
+          "size": 135166270,
+          "buildVersion": "21.33.6",
+          "sha256": "e3be16ead8b2b941db1ec93595ed5f7759951626aa786f6158bb989476b76290"
+        },
         {
           "version": "v1.3.1",
           "date": "2026-12-22T18:51:28Z",
@@ -29922,6 +29998,14 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "3.5.1",
+          "date": "2026-12-27T22:20:24Z",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
+          "size": 316418382,
+          "buildVersion": "151",
+          "sha256": "b5f2a12739e03a33f015a7f335aea4aac07a0e53ee42c27033b3fd1959b9ee9e"
+        },
+        {
           "version": "3.5",
           "date": "2026-12-27T05:00:57Z",
           "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
@@ -32449,8 +32533,8 @@
       "versions": [
         {
           "version": "9.51.1",
-          "date": "2026-12-24T00:00:00Z",
-          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_1.4_9.51.1.ipa",
+          "date": "2026-12-28T00:00:00Z",
+          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_1.5_9.51.1.ipa",
           "size": 111689208
         },
         {
