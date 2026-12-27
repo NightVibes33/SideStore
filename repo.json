@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit a9bb7c2ef467ffde399ed02071725f78acd92e14. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit c85f34044d9c68269a584f196074d27024fa9388. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -43,6 +43,420 @@
           "localizedDescription": "hopefully fixed:",
           "buildVersion": "8",
           "sha256": "bf3fb815bd7a6d4b7f21827b4deed002e36a9fd22f20f2270bc17ef48b87d243"
+        }
+      ]
+    },
+    {
+      "name": "Cyanide",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "kolbicz",
+      "localizedDescription": "GitHub project request: kolbicz/Cyanide.",
+      "subtitle": "GitHub project request: kolbicz/Cyanide.",
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/cyanide/main/Cyanide/Assets.xcassets/AppIcon.appiconset/icon-ios-1024x1024.png",
+      "category": "Exploit",
+      "versions": [
+        {
+          "version": "v1.42.0-test2",
+          "date": "2026-12-19T01:09:22Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test2/Cyanide-1.42.0.ipa",
+          "size": 7391420,
+          "buildVersion": "1042002",
+          "sha256": "3ad2b99b32af7c6b1a35a114d6a8bb83c85eb557d5c8d4e5e9daddc5aa44edb6"
+        },
+        {
+          "version": "v1.42.0-test1",
+          "date": "2026-12-18T22:41:31Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test1/Cyanide-1.42.0.ipa",
+          "size": 9887890,
+          "buildVersion": "1042001",
+          "sha256": "d3c16bc03ad29f523f03be53e4c4d9326e4653c84d3c986c27c89d7bfc939cc6"
+        },
+        {
+          "version": "v1.42.0",
+          "date": "2026-12-14T00:17:10Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
+          "size": 7389946,
+          "buildVersion": "1042000",
+          "sha256": "15e829c366b7b442651d7109297db1632a077873dba73d09145d8fa0acfda97d"
+        },
+        {
+          "version": "v1.41.0",
+          "date": "2026-12-07T20:15:36Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.41.0/Cyanide-1.41.0.ipa",
+          "size": 7383713,
+          "buildVersion": "1041000",
+          "sha256": "ff6f1cbda5edda3ae93cd977d7434387c9184639104bebda8473e73f3c0f41ff"
+        },
+        {
+          "version": "v1.40.0-test3",
+          "date": "2026-12-01T13:50:44Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0-test3/Cyanide-1.40.0.ipa",
+          "size": 7369434,
+          "buildVersion": "1040003",
+          "sha256": "4a963ec3fb022a0e5e38c42226e74493d5e4a86e7a02790c6cd9893ad6cef159"
+        },
+        {
+          "version": "v1.40.0-test2",
+          "date": "2026-11-30T22:48:15Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0-test2/Cyanide-1.40.0.ipa",
+          "size": 7369459,
+          "buildVersion": "1040002",
+          "sha256": "057c2e54d9a94888da81eec9234fe16bdda02525449e2bb8daabe1bfdc22bf79"
+        },
+        {
+          "version": "v1.40.0-test1",
+          "date": "2026-11-30T12:51:17Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0-test1/Cyanide-1.40.0.ipa",
+          "size": 7369321,
+          "buildVersion": "1040001",
+          "sha256": "0a67cad8089275697274e3feec523d95e002a78ac7146ba9ed0ec1e781fa573a"
+        },
+        {
+          "version": "v1.40.0",
+          "date": "2026-11-25T20:23:42Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0/Cyanide-1.40.0.ipa",
+          "size": 7370046,
+          "buildVersion": "1040000",
+          "sha256": "e5571be28142ffffe54ffe0a0c34ff60032aca535ea4522b1be2422a93ba83cd"
+        },
+        {
+          "version": "v1.31.0-test1",
+          "date": "2026-11-25T15:47:16Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.31.0-test1/Cyanide-1.31.0.ipa",
+          "size": 7084967,
+          "buildVersion": "1031001",
+          "sha256": "8f5cd3249aa166c7604bf9d09ba10da44a641d7a80cee123d5cc39ac47119578"
+        },
+        {
+          "version": "v1.31.0",
+          "date": "2026-11-22T16:55:47Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.31.0/Cyanide-1.31.0.ipa",
+          "size": 7081563,
+          "buildVersion": "1031000",
+          "sha256": "798f84f9753ec2f6914b893530ed800270f8f41de38102b871c59a55b645efa8"
+        },
+        {
+          "version": "v1.30.0",
+          "date": "2026-11-21T21:37:01Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.30.0/Cyanide-1.30.0.ipa",
+          "size": 7080735,
+          "buildVersion": "1030000",
+          "sha256": "ec3a0177b3b73759d3321f8117d1f2265b488fc11a0068a690f57bb6eb63961d"
+        },
+        {
+          "version": "v1.21.0-test1",
+          "date": "2026-11-21T19:18:10Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.21.0-test1/Cyanide-1.21.0.ipa",
+          "size": 7227593,
+          "buildVersion": "1021004",
+          "sha256": "33078c85409bce878f21caf42d29e68f8b16a9447fea2ce2270e11e0b682bf8c"
+        },
+        {
+          "version": "v1.21.0",
+          "date": "2026-11-17T14:40:50Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.21.0/Cyanide-1.21.0.ipa",
+          "size": 7217091,
+          "buildVersion": "1021000",
+          "sha256": "596e7b5b2ffc07841594077461a0c90f58563a1b8c1d79a5da7f96bead2d2411"
+        },
+        {
+          "version": "v1.20.0",
+          "date": "2026-11-15T16:03:03Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.20.0/Cyanide-1.20.0.ipa",
+          "size": 7211869,
+          "buildVersion": "1020001",
+          "sha256": "1123613fa002790185000d4b3d234da6cacb2a681d556da1fe4df60194132cf1"
+        },
+        {
+          "version": "v1.19.0",
+          "date": "2026-11-14T17:02:56Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.19.0/Cyanide-1.19.0.ipa",
+          "size": 7200272,
+          "buildVersion": "1019000",
+          "sha256": "b0bfcb34a2da19eb775716e8eb3c8d9078c90f707b6d0728e2738b65c0110372"
+        },
+        {
+          "version": "v1.18.0",
+          "date": "2026-11-14T14:44:13Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.18.0/Cyanide-1.18.0.ipa",
+          "size": 7187794,
+          "buildVersion": "1018001",
+          "sha256": "2e16d240952d828e9a298f65e39b7a31c277dac4230072f10c694be2a1f4998a"
+        },
+        {
+          "version": "v1.17.0",
+          "date": "2026-11-08T19:26:40Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.17.0/Cyanide-1.17.0.ipa",
+          "size": 7159689,
+          "buildVersion": "1017000",
+          "sha256": "827a41b1b8a5146195982b05b25f6e926cfd4e5d154f9918e72614277bf21dec"
+        },
+        {
+          "version": "v1.16.0",
+          "date": "2026-10-30T15:33:07Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.16.0/Cyanide-1.16.0.ipa",
+          "size": 7126727,
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`. > **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement. > Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices) # Cyanide 1.16.0 Supervised mode, Gravity Lite without the Installer, and live tweaks in the background again. ## New - **Supervision** (Settings → System → Supervision): Activate marks the device as supervised, with \"Cyanide\" as the organization, so configuration profiles with supervised-only restrictions can be installed. Only the flag is set: no device management is involved and nothing is restricted by itself. - Takes effect right away (reopen Settings) and persists across reboots. - Deactivate puts the previous state back. A device supervised by a real organization is left alone. - **Gravity Lite** now has Activate / Deactivate buttons on its Settings page and is no longer an Installer package. A full exploit run is only offered when there is no saved kernel access. ## Fixes - **Live tweaks run in the background again**: Gravity Lite, StatBar, NSBar, NiceBar Lite, Axon Lite and LiveWP keep updating while Cyanide is in the background (needs \"Keep app alive in background\", on by default). - **Location Services control** (Control Center / Shortcuts): switching it while a live tweak runs no longer crashes SpringBoard. - **iPad Dock with SBCustomizer's extra Dock icons** ([#12](https://github.com/kolbicz/Cyanide/issues/12)): the iPad Dock is resized after SBCustomizer changes the Dock, so an extra icon is no longer squeezed in at the left edge. ## Removed - **Sandbox escape** launch option. The File Browser, Cache Cleaner, System Info and the Lara tools lift the sandbox themselves when opened, so runs no longer spend a step on it. ## About A18 / M4 On A18 / M4 devices a run has about a 50/50 chance of rebooting the device (a kernel \"panic\") instead of succeeding — a known limit of these chips that can't be fully fixed. It's a coin flip, so if it reboots, just try again; a few attempts usually gets there. Once a run works, it stays working until your next restart. If you keep hitting panics, Settings → Launch Options has four knobs for the A18 chain — exploit path (pe_v3 default, pe_v1 / pe_v2), memory shaping, interleaved search and bounded search. Defaults are unchanged in this release; other combinations may do better on your device. Each applies to the next fresh run.",
+          "buildVersion": "1016000",
+          "sha256": "b7112333052219a9b8152a07d82d154d4c7ae1ac17d79a78766a72cd68815b1f"
+        },
+        {
+          "version": "v1.15.0",
+          "date": "2026-10-25T11:56:37Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.15.0/Cyanide-1.15.0.ipa",
+          "size": 7121769,
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`. > **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement. > Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices) # Cyanide 1.15.0 The iPad Dock, with its App Library button, on iPhone. ## New - **iPad Dock** (Installer → SpringBoard): turns the Dock into SpringBoard's own iPad-style Dock, including the App Library button, for the current SpringBoard session. Writes no system files; turning it off brings the stock Dock back, and so does a respring. - The App Library button opens its own App Library, so the App Library page stays as it is. - Works together with **Disable App Library**: the App Library is then only in the Dock. - Ported from [hxhlb/cyanide](https://github.com/hxhlb/cyanide) (by Banana), with fixes for iOS 18 and for the App Library page breaking after the Dock's App Library was opened. ## About A18 / M4 On A18 / M4 devices a run has about a 50/50 chance of rebooting the device (a kernel \"panic\") instead of succeeding — a known limit of these chips that can't be fully fixed. It's a coin flip, so if it reboots, just try again; a few attempts usually gets there. Once a run works, it stays working until your next restart. If you keep hitting panics, Settings → Launch Options has four knobs for the A18 chain — exploit path (pe_v3 default, pe_v1 / pe_v2), memory shaping, interleaved search and bounded search. Defaults are unchanged in this release; other combinations may do better on your device. Each applies to the next fresh run.",
+          "buildVersion": "1015000",
+          "sha256": "01f8ebd72aee2eb404919b8c8f19662e6a87e17a9a2ebd645640375376d85703"
+        },
+        {
+          "version": "v1.14.0",
+          "date": "2026-10-25T10:08:29Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.14.0/Cyanide-1.14.0.ipa",
+          "size": 7114253,
+          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`. > **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement. > Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices) # Cyanide 1.14.0 Font Overwrite, including the Lock Screen clock, and SpringBoard Tools that apply together with your other tweaks. ## New - **Font Overwrite** (Settings → Lara): replace the system font, its italic and monospaced variants, or the **Lock Screen clock** with a font of your own. Thanks to [@rooootdev](https://github.com/rooootdev), whose lara this idea comes from. - The font is replaced in memory only. Nothing on the sealed system volume changes, and a restart always brings the original back. **Restore** does it without a restart (the original is backed up first). - Import a `.ttf`, `.otf` or `.ttc` from Files, tap it and pick what to replace. It has to be the same size as the system's font or smaller. - A plain font is adapted on the device so iOS accepts it as the system font (its weights and names, like lara's font patcher). Fonts with PostScript (CFF) outlines can't be adapted. - **Lock Screen Clock** changes every clock style at once. The weight slider has no effect on the new font. - The Lock Screen and its widgets are refreshed automatically. Respring to see the change everywhere else. ## Changes - **SpringBoard Tools:** new **Apply with Tweaks** switch. Your SpringBoard Tools look is applied in every Apply Tweaks run too, e.g. after a respring. ## Fixes - **SpringBoard Tools:** with Folder set to Disabled, folder backgrounds no longer come back while you swipe between Home Screen pages. ## About A18 / M4 On A18 / M4 devices a run has about a 50/50 chance of rebooting the device (a kernel \"panic\") instead of succeeding — a known limit of these chips that can't be fully fixed. It's a coin flip, so if it reboots, just try again; a few attempts usually gets there. Once a run works, it stays working until your next restart. If you keep hitting panics, Settings → Launch Options has four knobs for the A18 chain — exploit path (pe_v3 default, pe_v1 / pe_v2), memory shaping, interleaved search and bounded search. Defaults are unchanged in this release; other combinations may do better on your device. Each applies to the next fresh run.",
+          "buildVersion": "1014000",
+          "sha256": "1c7d22a6ebecd255eca834df57d26f8b83994de0229bb8d8686bb2c190dedc0e"
+        },
+        {
+          "version": "v1.13.0",
+          "date": "2026-10-24T11:07:32Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.13.0/Cyanide-1.13.0.ipa",
+          "size": 7091563,
+          "buildVersion": "1013000",
+          "sha256": "c8435d7d17906570b6661084b96c6b3889798762a703b8af41ae696d621ba9f3"
+        },
+        {
+          "version": "v1.12.0",
+          "date": "2026-10-23T13:51:26Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.12.0/Cyanide-1.12.0.ipa",
+          "size": 7087293,
+          "buildVersion": "1012000",
+          "sha256": "9011231cbf6e7ef88374100798d21e862b2145a923c7e23cb90fdc7e1e527f0b"
+        },
+        {
+          "version": "v1.11.0",
+          "date": "2026-10-21T22:25:03Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.11.0/Cyanide-1.11.0.ipa",
+          "size": 7072561,
+          "buildVersion": "1011000",
+          "sha256": "491282359521d45d683052a81f5d8088f6e935498412435292d763a3333de955"
+        },
+        {
+          "version": "v1.10.0",
+          "date": "2026-10-20T22:02:38Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.10.0/Cyanide-1.10.0.ipa",
+          "size": 7017295,
+          "buildVersion": "1010000",
+          "sha256": "4cc80a74a5da241e5a818b7ee8c2e789703585fc50ba8179e8048c26b948a1d8"
+        },
+        {
+          "version": "v1.9.0",
+          "date": "2026-10-19T14:40:22Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.9.0/Cyanide-1.9.0.ipa",
+          "size": 6963030,
+          "buildVersion": "1009000",
+          "sha256": "ab571944ce3020ebcb03f2ca454d2ecbccd33815c784a32006a402a676bd39f0"
+        },
+        {
+          "version": "v1.8.0",
+          "date": "2026-10-10T21:29:14Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.8.0/Cyanide-1.8.0.ipa",
+          "size": 6865682,
+          "buildVersion": "1008000",
+          "sha256": "562bce4331dc0edcb8b9605abc5a94c12c99d70dcc753527dd46af2a18da3822"
+        },
+        {
+          "version": "v1.7.3",
+          "date": "2026-10-09T21:10:55Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.7.3/Cyanide-1.7.3.ipa",
+          "size": 6676759,
+          "buildVersion": "1007003",
+          "sha256": "c63acf6649c893a2d09dd3423272af950e5fa99bbdcda7052f8472822134ea5e"
+        },
+        {
+          "version": "v1.7.2",
+          "date": "2026-10-07T20:56:03Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.7.2/Cyanide-1.7.2.ipa",
+          "size": 6666589,
+          "buildVersion": "1007002",
+          "sha256": "1252397c91dec71c9400dadcd9a45ca2febb78613dd6c883e0c16c9c9504bdd7"
+        },
+        {
+          "version": "v1.7.1",
+          "date": "2026-10-05T20:41:29Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.7.1/Cyanide-1.7.1.ipa",
+          "size": 6661327,
+          "buildVersion": "1007001",
+          "sha256": "5d125ec40122e59d514134d8a4831136b7ae36ec37853f5d867d7a98ca136cac"
+        },
+        {
+          "version": "v1.7.0",
+          "date": "2026-10-04T23:32:08Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.7.0/Cyanide-1.7.0.ipa",
+          "size": 8211284,
+          "buildVersion": "1007000",
+          "sha256": "34cb973744058655310cf7fcb65dde89092aea029d6b3705b3dc6121fc28b6d4"
+        },
+        {
+          "version": "v1.6.8",
+          "date": "2026-10-04T15:35:54Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.8/Cyanide-1.6.8.ipa",
+          "size": 6612215,
+          "buildVersion": "1006008",
+          "sha256": "afcc48fb9685db3a01a5b5c4c7d635a4003b44cf2330f56160a653c0ffcf3050"
+        },
+        {
+          "version": "v1.6.7",
+          "date": "2026-09-25T14:05:31Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.7/Cyanide-1.6.7.ipa",
+          "size": 7900691,
+          "buildVersion": "1006007",
+          "sha256": "29a870789aa291bcf70d1792323b6ecad28da4a198086c1e46c4e066680bf082"
+        },
+        {
+          "version": "v1.6.6",
+          "date": "2026-09-24T21:53:43Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.6/Cyanide-1.6.6.ipa",
+          "size": 7900741,
+          "buildVersion": "1006006",
+          "sha256": "2776c22b9d1194f2af24a047de65487364332b97e71ad42cb396345203908652"
+        },
+        {
+          "version": "v1.6.5",
+          "date": "2026-09-24T14:34:21Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.5/Cyanide-1.6.5.ipa",
+          "size": 7900868,
+          "buildVersion": "1006005",
+          "sha256": "fc68ea5712889749a8aa656a3a45117a71a2368b72d85ee15df110b5e587433d"
+        },
+        {
+          "version": "v1.6.4",
+          "date": "2026-09-23T17:12:30Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.4/Cyanide-1.6.4.ipa",
+          "size": 7900836,
+          "buildVersion": "1006004",
+          "sha256": "aec967a1b22f73f3edf91648e6f6631536efeecf055df364c471285f8de4b831"
+        },
+        {
+          "version": "v1.6.3",
+          "date": "2026-09-21T15:51:17Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.3/Cyanide-1.6.3.ipa",
+          "size": 7895462,
+          "buildVersion": "1006003",
+          "sha256": "ddd1d894e14430fa2aa551a1c40fb4fb96595beb8ecbf303e77b7e34f83cbf6b"
+        },
+        {
+          "version": "v1.6.2",
+          "date": "2026-09-20T23:28:48Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.2/Cyanide-1.6.2.ipa",
+          "size": 6541737,
+          "buildVersion": "1006002",
+          "sha256": "e2e006fd1fe813643a131c2208af8f4f6feb69e765b72e31dcea58dc0d2dfebd"
+        },
+        {
+          "version": "v1.6.1",
+          "date": "2026-09-17T14:19:58Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.1/Cyanide-1.6.1.ipa",
+          "size": 6544760,
+          "buildVersion": "1006001",
+          "sha256": "b811baaab63cd4e44d9d28b4f726b3f6ead4c2c187c68f3a77273ce1559defe5"
+        },
+        {
+          "version": "v1.6.0",
+          "date": "2026-09-16T17:44:35Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.0/Cyanide-1.6.0.ipa",
+          "size": 6544450,
+          "buildVersion": "1006000",
+          "sha256": "5ef5b352b725fb0d7828f982557b6ec5dbe9cd11f714edfa6b6664efc5a5e7f1"
+        },
+        {
+          "version": "v1.5.9",
+          "date": "2026-09-16T13:11:35Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.9/Cyanide-1.5.9.ipa",
+          "size": 6540452,
+          "buildVersion": "1005009",
+          "sha256": "9216154e6f51414a826b2557ed3b10e661bab8ee06669a27ab8dcd67b8b382d1"
+        },
+        {
+          "version": "v1.5.8",
+          "date": "2026-09-13T20:43:44Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.8/Cyanide-1.5.8.ipa",
+          "size": 6540771,
+          "buildVersion": "1005008",
+          "sha256": "0424bcab40f12906790fcce463c626173c7f4beb7014a04bce280d5f9ad07f2a"
+        },
+        {
+          "version": "v1.5.7",
+          "date": "2026-09-04T14:08:07Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.7/Cyanide-1.5.7.ipa",
+          "size": 6539547,
+          "buildVersion": "1005007",
+          "sha256": "dcce50869a4aebee7bef7c0b6e7ee7110fd610c3f991a0d2b7eb5af85e473c0c"
+        },
+        {
+          "version": "v1.5.6",
+          "date": "2026-09-01T12:24:51Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.6/Cyanide-1.5.6.ipa",
+          "size": 6533240,
+          "buildVersion": "1005006",
+          "sha256": "d27f63d6c1fb74bee0adb2d7d0de1385de7b2fc6549fd3516032f1433bae8d8c"
+        },
+        {
+          "version": "v1.5.5",
+          "date": "2026-08-30T23:59:17Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.5/Cyanide-1.5.5.ipa",
+          "size": 6527307,
+          "buildVersion": "1005005",
+          "sha256": "1cac6d8c8329fce48353f7bce43caac68a98c16f1fe2085fe99f9ccf263de3ab"
+        },
+        {
+          "version": "v1.5.4",
+          "date": "2026-08-30T22:58:00Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.4/Cyanide-1.5.4.ipa",
+          "size": 6527017,
+          "buildVersion": "1005004",
+          "sha256": "c6278f55ce7b4b662a67f801eb04ab2fe5d12004d62e937be553ee2ff0b7a851"
+        },
+        {
+          "version": "v1.5.3",
+          "date": "2026-08-30T21:41:10Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.3/Cyanide-1.5.3.ipa",
+          "size": 6594661,
+          "buildVersion": "1005003",
+          "sha256": "d3a01dba52aa4f8bf5c782f6c4b887627bda08aa9eca5314210930558cfe6c2e"
+        },
+        {
+          "version": "v1.5.2",
+          "date": "2026-08-30T18:36:24Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.2/Cyanide-1.5.2.ipa",
+          "size": 6592643,
+          "buildVersion": "1005002",
+          "sha256": "7c214ac25ad7162c39366e2266d81625569d6e82d4f672387b2830fe9b5bc740"
+        },
+        {
+          "version": "v1.5.1",
+          "date": "2026-08-30T17:46:13Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.1/Cyanide-1.5.1.ipa",
+          "size": 6594484,
+          "buildVersion": "1005001",
+          "sha256": "8a0c829598f19934320674b4ae2f7cb42fff861505ae2a1f6f70a1b5a2fcbbf4"
+        },
+        {
+          "version": "v1.5",
+          "date": "2026-08-30T17:32:37Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5/Cyanide-1.5.ipa",
+          "size": 6591440,
+          "buildVersion": "1005000",
+          "sha256": "12ba79ccb734e85680e23297f8792b39234c86e2918795fb6b175a06ea290f9e"
+        },
+        {
+          "version": "v1.4",
+          "date": "2026-07-26T12:52:58Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.4/Cyanide-1.4.ipa",
+          "size": 6587253,
+          "buildVersion": "1004000",
+          "sha256": "4145973c7d0ce3433096ccb8a4a0671590c864e0aa17970e24d429a81e014f46"
         }
       ]
     },
@@ -104,6 +518,38 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "v1.0.20",
+          "date": "2026-12-27T07:22:20Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.20/lara-f2.ipa",
+          "size": 6717467,
+          "buildVersion": "21",
+          "sha256": "148fcc1cc1e32267db76a1bb121cf01d749ccf00782d0f9cb9ba85e9e3b6979a"
+        },
+        {
+          "version": "v1.0.19",
+          "date": "2026-12-27T07:12:25Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.19/lara-f2.ipa",
+          "size": 6716386,
+          "buildVersion": "20",
+          "sha256": "ea366513a2507adb608a8668dd0804fa5443b00c31d3acfcc56cff0a27222924"
+        },
+        {
+          "version": "v1.0.18",
+          "date": "2026-12-27T07:05:18Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.18/lara-f2.ipa",
+          "size": 6716299,
+          "buildVersion": "19",
+          "sha256": "4d4565198f79486a60a56dc247ed108dd8d6100559f6e7b908d475fc296e0df0"
+        },
+        {
+          "version": "v1.0.17",
+          "date": "2026-12-27T06:52:04Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.17/lara-f2.ipa",
+          "size": 6247565,
+          "buildVersion": "18",
+          "sha256": "240f15e998bb429c350f060be48ea80f46856bd39c42f8d396d1681d96d0bd36"
+        },
+        {
           "version": "v1.0.16",
           "date": "2026-12-27T06:33:08Z",
           "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.16/lara-f2.ipa",
@@ -162,6 +608,30 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "f56a1a3a1e419e07b9024a061a2ec3adceeb3c32",
+          "date": "2026-12-27T07:16:08Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f56a1a3a1e419e07b9024a061a2ec3adceeb3c32-ccebe33a464f.ipa",
+          "size": 5507939,
+          "buildVersion": "199",
+          "sha256": "ccebe33a464f8b9406a25b2c17cb6cce7387ac7b3fbd79a924ad8dc72c968e35"
+        },
+        {
+          "version": "bfb642065ec79bfbac10a712aac2781d580a283d",
+          "date": "2026-12-27T07:09:08Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-bfb642065ec79bfbac10a712aac2781d580a283d-61c931e1c218.ipa",
+          "size": 5507105,
+          "buildVersion": "198",
+          "sha256": "61c931e1c2188665e78404bc6ada76f5505f671c44de44c4fd72402fec5f601b"
+        },
+        {
+          "version": "52fc6a65ca3db7f870cc12f56ed58f6a4db8adc7",
+          "date": "2026-12-27T07:01:19Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-52fc6a65ca3db7f870cc12f56ed58f6a4db8adc7-d52375b807ff.ipa",
+          "size": 5505444,
+          "buildVersion": "197",
+          "sha256": "d52375b807ff811e27794082a4d37d5653c6825772993e89fbdb4c1f5822f69c"
+        },
         {
           "version": "1e3a68e206e38c79a2e3dee8b29318db496cbf0c",
           "date": "2026-12-27T05:41:48Z",
@@ -1472,6 +1942,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "v1.4.5-build333",
+          "date": "2026-12-27T07:30:29Z",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build333/ALink-Apps-Plus-1.4.5-build333.ipa",
+          "size": 580241076,
+          "buildVersion": "333",
+          "sha256": "088ae3abe1498ad80e011cdcf79e7c54861726c289cb968ec0b52475605d3bd6"
+        },
         {
           "version": "v1.4.4-build332",
           "date": "2026-12-27T04:33:06Z",
@@ -22775,420 +23253,6 @@
           "size": 5524097,
           "buildVersion": "2",
           "sha256": "6593cf51c0353cc2a22f01178d22c60910a87f402d059758e9b6297d2fd49f24"
-        }
-      ]
-    },
-    {
-      "name": "Cyanide",
-      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
-      "developerName": "kolbicz",
-      "localizedDescription": "GitHub project request: kolbicz/Cyanide.",
-      "subtitle": "GitHub project request: kolbicz/Cyanide.",
-      "iconURL": "https://raw.githubusercontent.com/kolbicz/cyanide/main/Cyanide/Assets.xcassets/AppIcon.appiconset/icon-ios-1024x1024.png",
-      "category": "Exploit",
-      "versions": [
-        {
-          "version": "v1.42.0-test2",
-          "date": "2026-12-19T01:09:22Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test2/Cyanide-1.42.0.ipa",
-          "size": 7391420,
-          "buildVersion": "1042002",
-          "sha256": "3ad2b99b32af7c6b1a35a114d6a8bb83c85eb557d5c8d4e5e9daddc5aa44edb6"
-        },
-        {
-          "version": "v1.42.0-test1",
-          "date": "2026-12-18T22:41:31Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test1/Cyanide-1.42.0.ipa",
-          "size": 9887890,
-          "buildVersion": "1042001",
-          "sha256": "d3c16bc03ad29f523f03be53e4c4d9326e4653c84d3c986c27c89d7bfc939cc6"
-        },
-        {
-          "version": "v1.42.0",
-          "date": "2026-12-14T00:17:10Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
-          "size": 7389946,
-          "buildVersion": "1042000",
-          "sha256": "15e829c366b7b442651d7109297db1632a077873dba73d09145d8fa0acfda97d"
-        },
-        {
-          "version": "v1.41.0",
-          "date": "2026-12-07T20:15:36Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.41.0/Cyanide-1.41.0.ipa",
-          "size": 7383713,
-          "buildVersion": "1041000",
-          "sha256": "ff6f1cbda5edda3ae93cd977d7434387c9184639104bebda8473e73f3c0f41ff"
-        },
-        {
-          "version": "v1.40.0-test3",
-          "date": "2026-12-01T13:50:44Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0-test3/Cyanide-1.40.0.ipa",
-          "size": 7369434,
-          "buildVersion": "1040003",
-          "sha256": "4a963ec3fb022a0e5e38c42226e74493d5e4a86e7a02790c6cd9893ad6cef159"
-        },
-        {
-          "version": "v1.40.0-test2",
-          "date": "2026-11-30T22:48:15Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0-test2/Cyanide-1.40.0.ipa",
-          "size": 7369459,
-          "buildVersion": "1040002",
-          "sha256": "057c2e54d9a94888da81eec9234fe16bdda02525449e2bb8daabe1bfdc22bf79"
-        },
-        {
-          "version": "v1.40.0-test1",
-          "date": "2026-11-30T12:51:17Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0-test1/Cyanide-1.40.0.ipa",
-          "size": 7369321,
-          "buildVersion": "1040001",
-          "sha256": "0a67cad8089275697274e3feec523d95e002a78ac7146ba9ed0ec1e781fa573a"
-        },
-        {
-          "version": "v1.40.0",
-          "date": "2026-11-25T20:23:42Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0/Cyanide-1.40.0.ipa",
-          "size": 7370046,
-          "buildVersion": "1040000",
-          "sha256": "e5571be28142ffffe54ffe0a0c34ff60032aca535ea4522b1be2422a93ba83cd"
-        },
-        {
-          "version": "v1.31.0-test1",
-          "date": "2026-11-25T15:47:16Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.31.0-test1/Cyanide-1.31.0.ipa",
-          "size": 7084967,
-          "buildVersion": "1031001",
-          "sha256": "8f5cd3249aa166c7604bf9d09ba10da44a641d7a80cee123d5cc39ac47119578"
-        },
-        {
-          "version": "v1.31.0",
-          "date": "2026-11-22T16:55:47Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.31.0/Cyanide-1.31.0.ipa",
-          "size": 7081563,
-          "buildVersion": "1031000",
-          "sha256": "798f84f9753ec2f6914b893530ed800270f8f41de38102b871c59a55b645efa8"
-        },
-        {
-          "version": "v1.30.0",
-          "date": "2026-11-21T21:37:01Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.30.0/Cyanide-1.30.0.ipa",
-          "size": 7080735,
-          "buildVersion": "1030000",
-          "sha256": "ec3a0177b3b73759d3321f8117d1f2265b488fc11a0068a690f57bb6eb63961d"
-        },
-        {
-          "version": "v1.21.0-test1",
-          "date": "2026-11-21T19:18:10Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.21.0-test1/Cyanide-1.21.0.ipa",
-          "size": 7227593,
-          "buildVersion": "1021004",
-          "sha256": "33078c85409bce878f21caf42d29e68f8b16a9447fea2ce2270e11e0b682bf8c"
-        },
-        {
-          "version": "v1.21.0",
-          "date": "2026-11-17T14:40:50Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.21.0/Cyanide-1.21.0.ipa",
-          "size": 7217091,
-          "buildVersion": "1021000",
-          "sha256": "596e7b5b2ffc07841594077461a0c90f58563a1b8c1d79a5da7f96bead2d2411"
-        },
-        {
-          "version": "v1.20.0",
-          "date": "2026-11-15T16:03:03Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.20.0/Cyanide-1.20.0.ipa",
-          "size": 7211869,
-          "buildVersion": "1020001",
-          "sha256": "1123613fa002790185000d4b3d234da6cacb2a681d556da1fe4df60194132cf1"
-        },
-        {
-          "version": "v1.19.0",
-          "date": "2026-11-14T17:02:56Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.19.0/Cyanide-1.19.0.ipa",
-          "size": 7200272,
-          "buildVersion": "1019000",
-          "sha256": "b0bfcb34a2da19eb775716e8eb3c8d9078c90f707b6d0728e2738b65c0110372"
-        },
-        {
-          "version": "v1.18.0",
-          "date": "2026-11-14T14:44:13Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.18.0/Cyanide-1.18.0.ipa",
-          "size": 7187794,
-          "buildVersion": "1018001",
-          "sha256": "2e16d240952d828e9a298f65e39b7a31c277dac4230072f10c694be2a1f4998a"
-        },
-        {
-          "version": "v1.17.0",
-          "date": "2026-11-08T19:26:40Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.17.0/Cyanide-1.17.0.ipa",
-          "size": 7159689,
-          "buildVersion": "1017000",
-          "sha256": "827a41b1b8a5146195982b05b25f6e926cfd4e5d154f9918e72614277bf21dec"
-        },
-        {
-          "version": "v1.16.0",
-          "date": "2026-10-30T15:33:07Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.16.0/Cyanide-1.16.0.ipa",
-          "size": 7126727,
-          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`. > **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement. > Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices) # Cyanide 1.16.0 Supervised mode, Gravity Lite without the Installer, and live tweaks in the background again. ## New - **Supervision** (Settings → System → Supervision): Activate marks the device as supervised, with \"Cyanide\" as the organization, so configuration profiles with supervised-only restrictions can be installed. Only the flag is set: no device management is involved and nothing is restricted by itself. - Takes effect right away (reopen Settings) and persists across reboots. - Deactivate puts the previous state back. A device supervised by a real organization is left alone. - **Gravity Lite** now has Activate / Deactivate buttons on its Settings page and is no longer an Installer package. A full exploit run is only offered when there is no saved kernel access. ## Fixes - **Live tweaks run in the background again**: Gravity Lite, StatBar, NSBar, NiceBar Lite, Axon Lite and LiveWP keep updating while Cyanide is in the background (needs \"Keep app alive in background\", on by default). - **Location Services control** (Control Center / Shortcuts): switching it while a live tweak runs no longer crashes SpringBoard. - **iPad Dock with SBCustomizer's extra Dock icons** ([#12](https://github.com/kolbicz/Cyanide/issues/12)): the iPad Dock is resized after SBCustomizer changes the Dock, so an extra icon is no longer squeezed in at the left edge. ## Removed - **Sandbox escape** launch option. The File Browser, Cache Cleaner, System Info and the Lara tools lift the sandbox themselves when opened, so runs no longer spend a step on it. ## About A18 / M4 On A18 / M4 devices a run has about a 50/50 chance of rebooting the device (a kernel \"panic\") instead of succeeding — a known limit of these chips that can't be fully fixed. It's a coin flip, so if it reboots, just try again; a few attempts usually gets there. Once a run works, it stays working until your next restart. If you keep hitting panics, Settings → Launch Options has four knobs for the A18 chain — exploit path (pe_v3 default, pe_v1 / pe_v2), memory shaping, interleaved search and bounded search. Defaults are unchanged in this release; other combinations may do better on your device. Each applies to the next fresh run.",
-          "buildVersion": "1016000",
-          "sha256": "b7112333052219a9b8152a07d82d154d4c7ae1ac17d79a78766a72cd68815b1f"
-        },
-        {
-          "version": "v1.15.0",
-          "date": "2026-10-25T11:56:37Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.15.0/Cyanide-1.15.0.ipa",
-          "size": 7121769,
-          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`. > **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement. > Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices) # Cyanide 1.15.0 The iPad Dock, with its App Library button, on iPhone. ## New - **iPad Dock** (Installer → SpringBoard): turns the Dock into SpringBoard's own iPad-style Dock, including the App Library button, for the current SpringBoard session. Writes no system files; turning it off brings the stock Dock back, and so does a respring. - The App Library button opens its own App Library, so the App Library page stays as it is. - Works together with **Disable App Library**: the App Library is then only in the Dock. - Ported from [hxhlb/cyanide](https://github.com/hxhlb/cyanide) (by Banana), with fixes for iOS 18 and for the App Library page breaking after the Dock's App Library was opened. ## About A18 / M4 On A18 / M4 devices a run has about a 50/50 chance of rebooting the device (a kernel \"panic\") instead of succeeding — a known limit of these chips that can't be fully fixed. It's a coin flip, so if it reboots, just try again; a few attempts usually gets there. Once a run works, it stays working until your next restart. If you keep hitting panics, Settings → Launch Options has four knobs for the A18 chain — exploit path (pe_v3 default, pe_v1 / pe_v2), memory shaping, interleaved search and bounded search. Defaults are unchanged in this release; other combinations may do better on your device. Each applies to the next fresh run.",
-          "buildVersion": "1015000",
-          "sha256": "01f8ebd72aee2eb404919b8c8f19662e6a87e17a9a2ebd645640375376d85703"
-        },
-        {
-          "version": "v1.14.0",
-          "date": "2026-10-25T10:08:29Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.14.0/Cyanide-1.14.0.ipa",
-          "size": 7114253,
-          "localizedDescription": "> **Supported:** iPhone / iPad on iOS/iPadOS `17.0 – 18.7.1` or `26.0 – 26.0.1`. > **Not supported:** iPhone 17 (A19 / A19 Pro) and M5 — Memory Integrity Enforcement. > Any other device on a supported version works. [Details](https://github.com/kolbicz/Cyanide#supported-devices) # Cyanide 1.14.0 Font Overwrite, including the Lock Screen clock, and SpringBoard Tools that apply together with your other tweaks. ## New - **Font Overwrite** (Settings → Lara): replace the system font, its italic and monospaced variants, or the **Lock Screen clock** with a font of your own. Thanks to [@rooootdev](https://github.com/rooootdev), whose lara this idea comes from. - The font is replaced in memory only. Nothing on the sealed system volume changes, and a restart always brings the original back. **Restore** does it without a restart (the original is backed up first). - Import a `.ttf`, `.otf` or `.ttc` from Files, tap it and pick what to replace. It has to be the same size as the system's font or smaller. - A plain font is adapted on the device so iOS accepts it as the system font (its weights and names, like lara's font patcher). Fonts with PostScript (CFF) outlines can't be adapted. - **Lock Screen Clock** changes every clock style at once. The weight slider has no effect on the new font. - The Lock Screen and its widgets are refreshed automatically. Respring to see the change everywhere else. ## Changes - **SpringBoard Tools:** new **Apply with Tweaks** switch. Your SpringBoard Tools look is applied in every Apply Tweaks run too, e.g. after a respring. ## Fixes - **SpringBoard Tools:** with Folder set to Disabled, folder backgrounds no longer come back while you swipe between Home Screen pages. ## About A18 / M4 On A18 / M4 devices a run has about a 50/50 chance of rebooting the device (a kernel \"panic\") instead of succeeding — a known limit of these chips that can't be fully fixed. It's a coin flip, so if it reboots, just try again; a few attempts usually gets there. Once a run works, it stays working until your next restart. If you keep hitting panics, Settings → Launch Options has four knobs for the A18 chain — exploit path (pe_v3 default, pe_v1 / pe_v2), memory shaping, interleaved search and bounded search. Defaults are unchanged in this release; other combinations may do better on your device. Each applies to the next fresh run.",
-          "buildVersion": "1014000",
-          "sha256": "1c7d22a6ebecd255eca834df57d26f8b83994de0229bb8d8686bb2c190dedc0e"
-        },
-        {
-          "version": "v1.13.0",
-          "date": "2026-10-24T11:07:32Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.13.0/Cyanide-1.13.0.ipa",
-          "size": 7091563,
-          "buildVersion": "1013000",
-          "sha256": "c8435d7d17906570b6661084b96c6b3889798762a703b8af41ae696d621ba9f3"
-        },
-        {
-          "version": "v1.12.0",
-          "date": "2026-10-23T13:51:26Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.12.0/Cyanide-1.12.0.ipa",
-          "size": 7087293,
-          "buildVersion": "1012000",
-          "sha256": "9011231cbf6e7ef88374100798d21e862b2145a923c7e23cb90fdc7e1e527f0b"
-        },
-        {
-          "version": "v1.11.0",
-          "date": "2026-10-21T22:25:03Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.11.0/Cyanide-1.11.0.ipa",
-          "size": 7072561,
-          "buildVersion": "1011000",
-          "sha256": "491282359521d45d683052a81f5d8088f6e935498412435292d763a3333de955"
-        },
-        {
-          "version": "v1.10.0",
-          "date": "2026-10-20T22:02:38Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.10.0/Cyanide-1.10.0.ipa",
-          "size": 7017295,
-          "buildVersion": "1010000",
-          "sha256": "4cc80a74a5da241e5a818b7ee8c2e789703585fc50ba8179e8048c26b948a1d8"
-        },
-        {
-          "version": "v1.9.0",
-          "date": "2026-10-19T14:40:22Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.9.0/Cyanide-1.9.0.ipa",
-          "size": 6963030,
-          "buildVersion": "1009000",
-          "sha256": "ab571944ce3020ebcb03f2ca454d2ecbccd33815c784a32006a402a676bd39f0"
-        },
-        {
-          "version": "v1.8.0",
-          "date": "2026-10-10T21:29:14Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.8.0/Cyanide-1.8.0.ipa",
-          "size": 6865682,
-          "buildVersion": "1008000",
-          "sha256": "562bce4331dc0edcb8b9605abc5a94c12c99d70dcc753527dd46af2a18da3822"
-        },
-        {
-          "version": "v1.7.3",
-          "date": "2026-10-09T21:10:55Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.7.3/Cyanide-1.7.3.ipa",
-          "size": 6676759,
-          "buildVersion": "1007003",
-          "sha256": "c63acf6649c893a2d09dd3423272af950e5fa99bbdcda7052f8472822134ea5e"
-        },
-        {
-          "version": "v1.7.2",
-          "date": "2026-10-07T20:56:03Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.7.2/Cyanide-1.7.2.ipa",
-          "size": 6666589,
-          "buildVersion": "1007002",
-          "sha256": "1252397c91dec71c9400dadcd9a45ca2febb78613dd6c883e0c16c9c9504bdd7"
-        },
-        {
-          "version": "v1.7.1",
-          "date": "2026-10-05T20:41:29Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.7.1/Cyanide-1.7.1.ipa",
-          "size": 6661327,
-          "buildVersion": "1007001",
-          "sha256": "5d125ec40122e59d514134d8a4831136b7ae36ec37853f5d867d7a98ca136cac"
-        },
-        {
-          "version": "v1.7.0",
-          "date": "2026-10-04T23:32:08Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.7.0/Cyanide-1.7.0.ipa",
-          "size": 8211284,
-          "buildVersion": "1007000",
-          "sha256": "34cb973744058655310cf7fcb65dde89092aea029d6b3705b3dc6121fc28b6d4"
-        },
-        {
-          "version": "v1.6.8",
-          "date": "2026-10-04T15:35:54Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.8/Cyanide-1.6.8.ipa",
-          "size": 6612215,
-          "buildVersion": "1006008",
-          "sha256": "afcc48fb9685db3a01a5b5c4c7d635a4003b44cf2330f56160a653c0ffcf3050"
-        },
-        {
-          "version": "v1.6.7",
-          "date": "2026-09-25T14:05:31Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.7/Cyanide-1.6.7.ipa",
-          "size": 7900691,
-          "buildVersion": "1006007",
-          "sha256": "29a870789aa291bcf70d1792323b6ecad28da4a198086c1e46c4e066680bf082"
-        },
-        {
-          "version": "v1.6.6",
-          "date": "2026-09-24T21:53:43Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.6/Cyanide-1.6.6.ipa",
-          "size": 7900741,
-          "buildVersion": "1006006",
-          "sha256": "2776c22b9d1194f2af24a047de65487364332b97e71ad42cb396345203908652"
-        },
-        {
-          "version": "v1.6.5",
-          "date": "2026-09-24T14:34:21Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.5/Cyanide-1.6.5.ipa",
-          "size": 7900868,
-          "buildVersion": "1006005",
-          "sha256": "fc68ea5712889749a8aa656a3a45117a71a2368b72d85ee15df110b5e587433d"
-        },
-        {
-          "version": "v1.6.4",
-          "date": "2026-09-23T17:12:30Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.4/Cyanide-1.6.4.ipa",
-          "size": 7900836,
-          "buildVersion": "1006004",
-          "sha256": "aec967a1b22f73f3edf91648e6f6631536efeecf055df364c471285f8de4b831"
-        },
-        {
-          "version": "v1.6.3",
-          "date": "2026-09-21T15:51:17Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.3/Cyanide-1.6.3.ipa",
-          "size": 7895462,
-          "buildVersion": "1006003",
-          "sha256": "ddd1d894e14430fa2aa551a1c40fb4fb96595beb8ecbf303e77b7e34f83cbf6b"
-        },
-        {
-          "version": "v1.6.2",
-          "date": "2026-09-20T23:28:48Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.2/Cyanide-1.6.2.ipa",
-          "size": 6541737,
-          "buildVersion": "1006002",
-          "sha256": "e2e006fd1fe813643a131c2208af8f4f6feb69e765b72e31dcea58dc0d2dfebd"
-        },
-        {
-          "version": "v1.6.1",
-          "date": "2026-09-17T14:19:58Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.1/Cyanide-1.6.1.ipa",
-          "size": 6544760,
-          "buildVersion": "1006001",
-          "sha256": "b811baaab63cd4e44d9d28b4f726b3f6ead4c2c187c68f3a77273ce1559defe5"
-        },
-        {
-          "version": "v1.6.0",
-          "date": "2026-09-16T17:44:35Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.6.0/Cyanide-1.6.0.ipa",
-          "size": 6544450,
-          "buildVersion": "1006000",
-          "sha256": "5ef5b352b725fb0d7828f982557b6ec5dbe9cd11f714edfa6b6664efc5a5e7f1"
-        },
-        {
-          "version": "v1.5.9",
-          "date": "2026-09-16T13:11:35Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.9/Cyanide-1.5.9.ipa",
-          "size": 6540452,
-          "buildVersion": "1005009",
-          "sha256": "9216154e6f51414a826b2557ed3b10e661bab8ee06669a27ab8dcd67b8b382d1"
-        },
-        {
-          "version": "v1.5.8",
-          "date": "2026-09-13T20:43:44Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.8/Cyanide-1.5.8.ipa",
-          "size": 6540771,
-          "buildVersion": "1005008",
-          "sha256": "0424bcab40f12906790fcce463c626173c7f4beb7014a04bce280d5f9ad07f2a"
-        },
-        {
-          "version": "v1.5.7",
-          "date": "2026-09-04T14:08:07Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.7/Cyanide-1.5.7.ipa",
-          "size": 6539547,
-          "buildVersion": "1005007",
-          "sha256": "dcce50869a4aebee7bef7c0b6e7ee7110fd610c3f991a0d2b7eb5af85e473c0c"
-        },
-        {
-          "version": "v1.5.6",
-          "date": "2026-09-01T12:24:51Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.6/Cyanide-1.5.6.ipa",
-          "size": 6533240,
-          "buildVersion": "1005006",
-          "sha256": "d27f63d6c1fb74bee0adb2d7d0de1385de7b2fc6549fd3516032f1433bae8d8c"
-        },
-        {
-          "version": "v1.5.5",
-          "date": "2026-08-30T23:59:17Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.5/Cyanide-1.5.5.ipa",
-          "size": 6527307,
-          "buildVersion": "1005005",
-          "sha256": "1cac6d8c8329fce48353f7bce43caac68a98c16f1fe2085fe99f9ccf263de3ab"
-        },
-        {
-          "version": "v1.5.4",
-          "date": "2026-08-30T22:58:00Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.4/Cyanide-1.5.4.ipa",
-          "size": 6527017,
-          "buildVersion": "1005004",
-          "sha256": "c6278f55ce7b4b662a67f801eb04ab2fe5d12004d62e937be553ee2ff0b7a851"
-        },
-        {
-          "version": "v1.5.3",
-          "date": "2026-08-30T21:41:10Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.3/Cyanide-1.5.3.ipa",
-          "size": 6594661,
-          "buildVersion": "1005003",
-          "sha256": "d3a01dba52aa4f8bf5c782f6c4b887627bda08aa9eca5314210930558cfe6c2e"
-        },
-        {
-          "version": "v1.5.2",
-          "date": "2026-08-30T18:36:24Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.2/Cyanide-1.5.2.ipa",
-          "size": 6592643,
-          "buildVersion": "1005002",
-          "sha256": "7c214ac25ad7162c39366e2266d81625569d6e82d4f672387b2830fe9b5bc740"
-        },
-        {
-          "version": "v1.5.1",
-          "date": "2026-08-30T17:46:13Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5.1/Cyanide-1.5.1.ipa",
-          "size": 6594484,
-          "buildVersion": "1005001",
-          "sha256": "8a0c829598f19934320674b4ae2f7cb42fff861505ae2a1f6f70a1b5a2fcbbf4"
-        },
-        {
-          "version": "v1.5",
-          "date": "2026-08-30T17:32:37Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.5/Cyanide-1.5.ipa",
-          "size": 6591440,
-          "buildVersion": "1005000",
-          "sha256": "12ba79ccb734e85680e23297f8792b39234c86e2918795fb6b175a06ea290f9e"
-        },
-        {
-          "version": "v1.4",
-          "date": "2026-07-26T12:52:58Z",
-          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.4/Cyanide-1.4.ipa",
-          "size": 6587253,
-          "buildVersion": "1004000",
-          "sha256": "4145973c7d0ce3433096ccb8a4a0671590c864e0aa17970e24d429a81e014f46"
         }
       ]
     },
