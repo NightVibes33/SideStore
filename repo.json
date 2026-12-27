@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 50ce93cd74ff53d07b720e923b5404ba7c199826. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit df7efa3172f8f49e007102ae138fe7ed8de1bfd8. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -35,6 +35,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.filza5-bf3fb815bd7a.png",
       "category": "Exploit",
       "versions": [
+        {
+          "version": "3.6",
+          "date": "2026-12-27T14:01:13Z",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
+          "size": 21304979,
+          "buildVersion": "8",
+          "sha256": "6f8d8c7cee9fcfc6f9b6f1ee1625dbfdc6135415ea0ccd0e565a117b516a18c7"
+        },
         {
           "version": "3.5",
           "date": "2026-12-27T10:24:13Z",
@@ -499,11 +507,11 @@
       "versions": [
         {
           "version": "v2.2.6-build.73",
-          "date": "2026-12-26T19:27:52Z",
+          "date": "2026-12-27T14:37:39Z",
           "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
           "size": 63169606,
           "buildVersion": "73",
-          "sha256": "ee7ef8e3be1b3159e2c7a7dc0fd055bbebe95597d4494f4952b367cb77743a8d"
+          "sha256": "b7270a3fad72165504260f4a14911781c59d08e377e5a7cc1be13973280c6ebe"
         },
         {
           "version": "2.2.6",
@@ -525,6 +533,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.roooot.lara-1da01a2bab34.png",
       "category": "Exploit",
       "versions": [
+        {
+          "version": "bd06ff5a4cd7ad48d0d2b845b3cb8a41e8a01da5",
+          "date": "2026-12-27T13:51:08Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-bd06ff5a4cd7ad48d0d2b845b3cb8a41e8a01da5-7abb6ae74dc0.ipa",
+          "size": 8489633,
+          "buildVersion": "28",
+          "sha256": "7abb6ae74dc08b1b36927ab1f718031594c7e960b91d257a879a2f78cbe4bb47"
+        },
         {
           "version": "v1.0.27",
           "date": "2026-12-27T12:14:38Z",
@@ -696,6 +712,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "a8ab80b0231aab5ca102761ac183680d6e3633a8",
+          "date": "2026-12-27T13:46:21Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-a8ab80b0231aab5ca102761ac183680d6e3633a8-d722c3ab0239.ipa",
+          "size": 5392769,
+          "buildVersion": "237",
+          "sha256": "d722c3ab0239a45123229066c7c984a18638896decb933bc9e567375d21d909d"
+        },
         {
           "version": "2dc91200472a248034630ee43c3706c922d6589b",
           "date": "2026-12-27T13:19:51Z",
@@ -1764,6 +1788,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "13b4489872421fa06cbaf12222aaad99746a8cf6",
+          "date": "2026-12-27T14:28:58Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-13b4489872421fa06cbaf12222aaad99746a8cf6-d4770b83932b.ipa",
+          "size": 10390734,
+          "buildVersion": "1",
+          "sha256": "d4770b83932b350aa95bc7c8358a3ece64ea3fccdaa21643b5a5a2a369d4bfe5"
+        },
+        {
+          "version": "f5ec38f564530ddf6960b2efdb0efb49d19c3bfd",
+          "date": "2026-12-27T14:23:13Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-f5ec38f564530ddf6960b2efdb0efb49d19c3bfd-896d12e26d72.ipa",
+          "size": 6915863,
+          "buildVersion": "1",
+          "sha256": "896d12e26d72bbdc5f42ec6f16eb5b9bdf831352867fbc06bdd25e76fb5f9b96"
+        },
         {
           "version": "e4278a9bb62368e9d1302088f24b57ec249db705",
           "date": "2026-12-25T10:53:30Z",
@@ -6414,6 +6454,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ipaside.tetherless-460838b00ee7.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "v1.2.10",
+          "date": "2026-12-27T13:50:04Z",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.10/Tetherless-1.2.10-Legacy.ipa",
+          "size": 7294839,
+          "buildVersion": "100",
+          "sha256": "9d100fb4497fcbc5f5e4abff14acd25b276cb3c32c3b90d024b7befe4d9fefdd"
+        },
         {
           "version": "v1.2.9",
           "date": "2026-12-26T14:31:01Z",
@@ -15676,6 +15724,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ani.aayush262.dartotsu-61061fb157a4.png",
       "category": "Tools",
       "versions": [
+        {
+          "version": "e25f791",
+          "date": "2026-12-27T14:23:20Z",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/e25f791/Dartotsu-iOS-main.ipa",
+          "size": 89345163,
+          "buildVersion": "1.2.2",
+          "sha256": "68475c06a3039cec4ff837cdeef69e2b019332fd72bcf6e8f3eeb377d98f26be"
+        },
         {
           "version": "cd6d1ab",
           "date": "2026-12-19T15:07:45Z",
