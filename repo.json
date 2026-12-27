@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 945a616687f4adc7cfff665524977b00f11b0c58. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit a9bb7c2ef467ffde399ed02071725f78acd92e14. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -104,6 +104,30 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "v1.0.16",
+          "date": "2026-12-27T06:33:08Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.16/lara-f2.ipa",
+          "size": 6212650,
+          "buildVersion": "17",
+          "sha256": "671f21c2acf068b0acc2e80ff6624b5c3e9429645b52533f68289e756ae4780b"
+        },
+        {
+          "version": "v1.0.15",
+          "date": "2026-12-27T06:28:17Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.15/lara-f2.ipa",
+          "size": 6212561,
+          "buildVersion": "16",
+          "sha256": "00a32e983bebf794b7a30f42ee11ea9719372abc2a10193c26595923d5d9df2e"
+        },
+        {
+          "version": "v1.0.14",
+          "date": "2026-12-27T05:58:26Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.14/lara-f2.ipa",
+          "size": 6212385,
+          "buildVersion": "15",
+          "sha256": "37af76132055ace6e897f65ecec8306c389504dea77f814c48638b7b52b3048f"
+        },
+        {
           "version": "v1.0.13",
           "date": "2026-12-27T05:27:04Z",
           "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.13/lara-f2.ipa",
@@ -138,6 +162,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "1e3a68e206e38c79a2e3dee8b29318db496cbf0c",
+          "date": "2026-12-27T05:41:48Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-1e3a68e206e38c79a2e3dee8b29318db496cbf0c-8d00b9334f1d.ipa",
+          "size": 5504302,
+          "buildVersion": "196",
+          "sha256": "8d00b9334f1d5c0bf6db016328e4157d8557cde4c45f057e69f2888e1ae90f06"
+        },
         {
           "version": "f3e9bf1fec80c534419fd3576270816fa76aef1c",
           "date": "2026-12-27T05:12:47Z",
