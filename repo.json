@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 6f0c943c981d4c00a5a25825dd8191e268d36fe3. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 9cfb3361584889ea30b04ddbb27696ebbe2fa7f0. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -122,6 +122,30 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "263891619cb6bef0f505e45a6315ed6b26e64535",
+          "date": "2026-12-27T03:21:06Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-263891619cb6bef0f505e45a6315ed6b26e64535-dde82c858256.ipa",
+          "size": 5486068,
+          "buildVersion": "191",
+          "sha256": "dde82c8582569489b695d96860d5ecdc0f5a1dbd69193adb7854e6a5a80a310a"
+        },
+        {
+          "version": "e551eea63b250fcba9ddf8618f051c7a573cc516",
+          "date": "2026-12-27T03:07:37Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-e551eea63b250fcba9ddf8618f051c7a573cc516-cd97def25f45.ipa",
+          "size": 5485768,
+          "buildVersion": "190",
+          "sha256": "cd97def25f455fa8c31968728ffd0276b32cd3a168eb482e3412247dd7bd558b"
+        },
+        {
+          "version": "70508ebe674e17012c377830d0b073eb0fadcce0",
+          "date": "2026-12-27T02:41:20Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-70508ebe674e17012c377830d0b073eb0fadcce0-0c7cbf764aac.ipa",
+          "size": 5483872,
+          "buildVersion": "189",
+          "sha256": "0c7cbf764aace673c2231733e97e94e12e33ffb775a0d225a948e3e8e31e4836"
+        },
         {
           "version": "8e72770488329bca965b55463637c55353d0fbae",
           "date": "2026-12-27T02:27:05Z",
@@ -26962,6 +26986,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "v0.3.23",
+          "date": "2026-12-27T03:29:03Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
+          "size": 446446934,
+          "buildVersion": "323",
+          "sha256": "5f00b818f52b98952b84dd5f21f05fa627799818d594160f9695f1e14306364a"
+        },
         {
           "version": "6d79c0113d247582daff8f3a59ddba6c0a0f93d9",
           "date": "2026-12-27T01:50:50Z",
