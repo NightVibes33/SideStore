@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 2d15150cb8ea8625301767df30e8ab8b3bc23c52. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 7963b3b7a6211157ddc87e3e5071304940585fe5. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -526,6 +526,38 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "490d051dc1613895a2e82e93e672affff811112b",
+          "date": "2026-12-27T11:10:32Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-490d051dc1613895a2e82e93e672affff811112b-8577a2a62b4f.ipa",
+          "size": 8463624,
+          "buildVersion": "26",
+          "sha256": "8577a2a62b4f6e6b1c9ff14958b6bf311c46e450a8ee99b6f71dafe617f97d1e"
+        },
+        {
+          "version": "v1.0.25",
+          "date": "2026-12-27T11:01:10Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.25/lara-f2.ipa",
+          "size": 7141273,
+          "buildVersion": "26",
+          "sha256": "39740ec0c116f0a2d82409d21976e1f3dd7912a552080a0310245309897c4cc8"
+        },
+        {
+          "version": "5fdb9e6c717e3375654253d2d52f0ca6918c6f89",
+          "date": "2026-12-27T10:38:09Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-5fdb9e6c717e3375654253d2d52f0ca6918c6f89-75dd887ea8a5.ipa",
+          "size": 8462343,
+          "buildVersion": "25",
+          "sha256": "75dd887ea8a548a2104bb7ae7a5edad593fda2565ada719735b4b670a0f22b9f"
+        },
+        {
+          "version": "5daea415bfc818f26e7b3a65fd223bf54822e2a2",
+          "date": "2026-12-27T10:35:57Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-5daea415bfc818f26e7b3a65fd223bf54822e2a2-0a8ea55db911.ipa",
+          "size": 8462345,
+          "buildVersion": "25",
+          "sha256": "0a8ea55db911809aa0acb3f69cd1cdde9f9abaa786768033867ed4d6d9ef42df"
+        },
+        {
           "version": "v1.0.24",
           "date": "2026-12-27T10:32:41Z",
           "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.24/lara-f2.ipa",
@@ -648,6 +680,46 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "2b38ee6acf658c05b9d75837db11f0c83f843fe4",
+          "date": "2026-12-27T11:30:18Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2b38ee6acf658c05b9d75837db11f0c83f843fe4-e1fb4322bb87.ipa",
+          "size": 5523034,
+          "buildVersion": "217",
+          "sha256": "e1fb4322bb8702ccaccf1c279bda8e8855e102ef9999d30a4b37890b55f70a64"
+        },
+        {
+          "version": "90c9f88f39ba65e27e6750eec0728d1a2eb9f6c4",
+          "date": "2026-12-27T11:21:36Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-90c9f88f39ba65e27e6750eec0728d1a2eb9f6c4-ad3951ce57bf.ipa",
+          "size": 5523035,
+          "buildVersion": "216",
+          "sha256": "ad3951ce57bf47b1c4998dff0a5db3615ffec362bfa420159d83213320412884"
+        },
+        {
+          "version": "0d6d470bb8170f98bc054ea44d977284df25fb9a",
+          "date": "2026-12-27T11:08:31Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-0d6d470bb8170f98bc054ea44d977284df25fb9a-8afbf4dc4d37.ipa",
+          "size": 5522990,
+          "buildVersion": "215",
+          "sha256": "8afbf4dc4d3728d62b2861ab6f7b8eaa24bacf7d1ab77ef581f6ad432d240384"
+        },
+        {
+          "version": "8c15d67bb9766dc49d6333436c1f2147dea1a149",
+          "date": "2026-12-27T10:57:10Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8c15d67bb9766dc49d6333436c1f2147dea1a149-427a9d45c348.ipa",
+          "size": 5522988,
+          "buildVersion": "214",
+          "sha256": "427a9d45c3488629f251e469db3c156534be232b7ed4fadf55211db42c772ee1"
+        },
+        {
+          "version": "43fb875fe2a38c9ff6d94c49539089620ee7bedb",
+          "date": "2026-12-27T10:33:42Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-43fb875fe2a38c9ff6d94c49539089620ee7bedb-cf2df45a7790.ipa",
+          "size": 5522647,
+          "buildVersion": "213",
+          "sha256": "cf2df45a7790ed995e0ea0535e35ac6a5852b536cde9fc91dfed95525286e412"
+        },
         {
           "version": "492078fb81e593420a0e87f201508b2298bf3737",
           "date": "2026-12-27T10:21:08Z",
