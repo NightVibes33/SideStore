@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 8834c2bce96f841138c0a42bd3cfe4ff35f35755. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 6f0c943c981d4c00a5a25825dd8191e268d36fe3. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -122,6 +122,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "8e72770488329bca965b55463637c55353d0fbae",
+          "date": "2026-12-27T02:27:05Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-8e72770488329bca965b55463637c55353d0fbae-677188990a6c.ipa",
+          "size": 5482256,
+          "buildVersion": "188",
+          "sha256": "677188990a6ce4458f19c8a1874277fd61e45fbc5abc0742a9ea32d5e7c54046"
+        },
+        {
+          "version": "4f28ce40a761902a017c289ef1648a2eb7ddeaf9",
+          "date": "2026-12-27T02:21:06Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-4f28ce40a761902a017c289ef1648a2eb7ddeaf9-c614ca7bfec3.ipa",
+          "size": 5481759,
+          "buildVersion": "187",
+          "sha256": "c614ca7bfec324e144fd400c76f538bdb9ff95dd3b4cafee84132dd008d3b057"
+        },
         {
           "version": "4c9700e67fb5f73d0c08c5692aa31897761f6152",
           "date": "2026-12-27T01:56:54Z",
