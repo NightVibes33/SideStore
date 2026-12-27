@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 1c1635581b71159a469413e9c5a30a924d98e03c. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit 116a5ac7241cc3f09322934fdc8f03b685a99adf. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -534,6 +534,14 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "v1.0.29",
+          "date": "2026-12-27T17:16:17Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.29/lara-f2.ipa",
+          "size": 11656655,
+          "buildVersion": "30",
+          "sha256": "7b58491d4b4ce6de8239f0f4862c29c59bc143391305741cbbf4cbdafdfdba4e"
+        },
+        {
           "version": "v1.0.28",
           "date": "2026-12-27T14:57:33Z",
           "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.28/lara-f2.ipa",
@@ -720,6 +728,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "84cee67a6f21e9e96e1107bd2ae9ccd3b3c7b0cb",
+          "date": "2026-12-27T16:48:07Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-84cee67a6f21e9e96e1107bd2ae9ccd3b3c7b0cb-ba09e799dc7a.ipa",
+          "size": 5392030,
+          "buildVersion": "245",
+          "sha256": "ba09e799dc7a9084a80ab16f31bcb426f261ccde2b5fe6cef0c24d12f22c9454"
+        },
+        {
+          "version": "93a94aec60136b1ece635dafb36fc97a4e2a1f11",
+          "date": "2026-12-27T16:29:36Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-93a94aec60136b1ece635dafb36fc97a4e2a1f11-654996bfc6cb.ipa",
+          "size": 5392031,
+          "buildVersion": "244",
+          "sha256": "654996bfc6cbefa5199a513e0fc4743ecf03a8fd0198c984dc15c10bd0267fd3"
+        },
         {
           "version": "5a732ca644f65b0a22d751663d3030a573b1c8c1",
           "date": "2026-12-27T16:03:48Z",
@@ -1844,6 +1868,46 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "ee33fa4e5f2fe10113fdaa4544f78794bbbc7d07",
+          "date": "2026-12-27T17:33:45Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ee33fa4e5f2fe10113fdaa4544f78794bbbc7d07-79e64ad0bed2.ipa",
+          "size": 10416110,
+          "buildVersion": "1",
+          "sha256": "79e64ad0bed2d782661f43ffe62c860807d1e2b516cc62575695d69356a98733"
+        },
+        {
+          "version": "ec26a236559316182c696a058da9090c494c4d46",
+          "date": "2026-12-27T17:17:50Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ec26a236559316182c696a058da9090c494c4d46-adc9d6d34a75.ipa",
+          "size": 10416443,
+          "buildVersion": "1",
+          "sha256": "adc9d6d34a75743adbad3b26a26332581ffe48ff7e6620e720f6c64fc3f2a185"
+        },
+        {
+          "version": "515cdfb2e5dc19f71e2deb80426f9b2f146fa437",
+          "date": "2026-12-27T17:02:19Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-515cdfb2e5dc19f71e2deb80426f9b2f146fa437-4f896a7b625d.ipa",
+          "size": 10408936,
+          "buildVersion": "1",
+          "sha256": "4f896a7b625db05dbdbcd662343445d3adc007c35c29c51f70400dd1d34958a2"
+        },
+        {
+          "version": "8ee831a0b363f0c99db8491f23c57ec0bfd3fae6",
+          "date": "2026-12-27T16:49:35Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-8ee831a0b363f0c99db8491f23c57ec0bfd3fae6-912c4f1234ec.ipa",
+          "size": 10407844,
+          "buildVersion": "1",
+          "sha256": "912c4f1234ec304aeea04279551c8efe9aec4246edf8d660ecb1f5cf88174cd2"
+        },
+        {
+          "version": "ed603c05e0c541a715c19536c01752186078c3e8",
+          "date": "2026-12-27T16:38:54Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ed603c05e0c541a715c19536c01752186078c3e8-9ef0c344264e.ipa",
+          "size": 10410113,
+          "buildVersion": "1",
+          "sha256": "9ef0c344264e678ff19faaffc4b113bf57e0b71ff81297efeca2b6f422a4f5c4"
+        },
         {
           "version": "7890bb5203b53b77df8c6bb3dd9b2ebbb23c102e",
           "date": "2026-12-27T16:32:06Z",
@@ -12328,11 +12392,11 @@
       "versions": [
         {
           "version": "v3.2.0",
-          "date": "2026-12-27T11:54:49Z",
+          "date": "2026-12-27T17:31:25Z",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.2.0/AltLoad.ipa",
-          "size": 41241939,
+          "size": 20386337,
           "buildVersion": "31",
-          "sha256": "41b4409e5be6835f021931a09fefbbfc5345393af177ab73f04a0041748ac9d7"
+          "sha256": "ac36a5af990aacfc04dc8a8558aec736f853de6a4929ddbce5763f7e27a6beb8"
         },
         {
           "version": "v3.1.0",
@@ -23476,6 +23540,14 @@
       "category": "Movies",
       "versions": [
         {
+          "version": "v3.2.4",
+          "date": "2026-12-27T17:21:44Z",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.4/AnymeX-iOS-v3.2.4.ipa",
+          "size": 91474697,
+          "buildVersion": "46",
+          "sha256": "7c94a0cb3ea98786992465eb338e70220c8bb4d97e8cde30423598910d64e24e"
+        },
+        {
           "version": "v3.2.3",
           "date": "2026-12-20T18:53:33Z",
           "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.3/AnymeX-iOS-v3.2.3.ipa",
@@ -27698,6 +27770,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "c9350f9dbfc4a3b05773a9879b73e58299403608",
+          "date": "2026-12-27T16:29:56Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-c9350f9dbfc4a3b05773a9879b73e58299403608-9608acfecb19.ipa",
+          "size": 290528986,
+          "buildVersion": "323",
+          "sha256": "9608acfecb194b48db4255dd33dac4027dc8a3fbbc85b798579d9f44f74321f2"
+        },
         {
           "version": "d849f5cfa2c3523fc0fd9b75fc653f521cb30b19",
           "date": "2026-12-27T04:41:03Z",
