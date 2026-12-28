@@ -1384,17 +1384,17 @@ private extension MyAppsViewController
         self.navigationItem.leftBarButtonItem?.isIndicatingActivity = true
         
         let group = AppManager.shared.install(.url(url), presentingViewController: self) { [weak self] result in
+            // Only the outcome is needed by the UI; don't carry a context-owned object across queues.
+            let outcome = result.map { _ in () }
             Task { @MainActor in
                 self?.navigationItem.leftBarButtonItem?.isIndicatingActivity = false
                 self?.sideloadingProgressView.observedProgress = nil
                 self?.sideloadingProgressView.setHidden(true, animated: true)
                 
-                switch result {
-                case .success(let installedApp):
+                switch outcome {
+                case .success:
                     completion(.success(()))
-                    installedApp.managedObjectContext?.perform {
-                        debugLog("Successfully installed app: \(installedApp.bundleIdentifier)")
-                    }
+                    debugLog("Successfully installed app.")
                 case .failure(let error):
                     if error is CancellationError {
                         completion(.failure(OperationError.cancelled))
@@ -1594,8 +1594,9 @@ private extension MyAppsViewController
                 }
                 
                 AppManager.shared.reinstall(installedApp, presentingViewController: self) { [weak self] (result) in
+                    let outcome = result.map { _ in () }
                     Task { @MainActor in
-                        switch result
+                        switch outcome
                         {
                         case .failure(let error) where error is CancellationError:
                             debugLog("Reinstall from cache cancelled.")
@@ -1606,8 +1607,8 @@ private extension MyAppsViewController
                                 ToastView(error: error, opensLog: true).show(in: self)
                             }
                             self?.reconfigureVisibleCells()
-                        case .success(let app):
-                            debugLog("Successfully reinstalled app from cache: \(app.name)")
+                        case .success:
+                            debugLog("Successfully reinstalled app from cache.")
                             self?.reconfigureVisibleCells()
                         }
                     }
@@ -1629,8 +1630,9 @@ private extension MyAppsViewController
                 }
                 
                 _ = AppManager.shared.install(.app(storeApp), presentingViewController: self) { [weak self] (result) in
+                    let outcome = result.map { _ in () }
                     Task { @MainActor in
-                        switch result
+                        switch outcome
                         {
                         case .failure(let error) where error is CancellationError:
                             debugLog("Reinstall from source cancelled.")
@@ -1641,8 +1643,8 @@ private extension MyAppsViewController
                                 ToastView(error: error, opensLog: true).show(in: self)
                             }
                             self?.reconfigureVisibleCells()
-                        case .success(let app):
-                            debugLog("Successfully reinstalled app from source: \(app.name)")
+                        case .success:
+                            debugLog("Successfully reinstalled app from source.")
                             self?.reconfigureVisibleCells()
                         }
                     }

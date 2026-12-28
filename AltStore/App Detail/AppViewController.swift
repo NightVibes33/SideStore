@@ -703,10 +703,12 @@ extension AppViewController
         InstallAppDialog.present(storeApp: self.app, from: self) { [weak self] in
             guard let self else { return }
             let group = AppManager.shared.install(.app(self.app), presentingViewController: self) { (result) in
-                debugLog("AppViewController: install completion handler invoked with result: \(result)")
+                // The callback may run on a different queue from the installed object.
+                let outcome = result.map { _ in () }
+                debugLog("AppViewController: install completion handler invoked.")
                 do
                 {
-                    _ = try result.get()
+                    try outcome.get()
                 }
                 catch is CancellationError
                 {
