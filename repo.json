@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit b01b898171d8a77f896e3615643e0f678f384d62. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit ff29257059b2f2653f1ba37d0d87ed8d64b23026. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -565,6 +565,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.roooot.lara-1da01a2bab34.png",
       "category": "Exploit",
       "versions": [
+        {
+          "version": "v1.0.34",
+          "date": "2026-12-28T05:36:10Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.34/lara-f2.ipa",
+          "size": 12323699,
+          "buildVersion": "35",
+          "sha256": "cf57bcf2edc1e3eb8d01f25c9800b7496fbd76e337a2150ce7d29067e001896c"
+        },
+        {
+          "version": "v1.0.33",
+          "date": "2026-12-28T04:49:26Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.33/lara-f2.ipa",
+          "size": 12317007,
+          "buildVersion": "34",
+          "sha256": "d0720ce8c5da4a4999a7b6934f984e26061ae530479d3dc7dff1268b4899fd7b"
+        },
         {
           "version": "v1.0.31",
           "date": "2026-12-27T19:07:23Z",
@@ -2100,6 +2116,38 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "b7a21a6759bd36758c2d98949537e009223e1596",
+          "date": "2026-12-28T05:00:39Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-b7a21a6759bd36758c2d98949537e009223e1596-2f8919fea5fd.ipa",
+          "size": 10463977,
+          "buildVersion": "5",
+          "sha256": "2f8919fea5fd9d52bb90f3df2b9cb016759d5e878c6f7d12d44721fbd0554c19"
+        },
+        {
+          "version": "01426bf24436ca439be22604c94f948c63f676b4",
+          "date": "2026-12-28T04:54:13Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-01426bf24436ca439be22604c94f948c63f676b4-66681f6902e5.ipa",
+          "size": 10463751,
+          "buildVersion": "5",
+          "sha256": "66681f6902e53cda8e0cde7f07f61c6ee5177d564bdd8b0b4517d32490b8ecf0"
+        },
+        {
+          "version": "f536b08b0a82631030e6dd51d5afa85022698155",
+          "date": "2026-12-28T04:45:00Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-f536b08b0a82631030e6dd51d5afa85022698155-6d18081651f4.ipa",
+          "size": 10462817,
+          "buildVersion": "5",
+          "sha256": "6d18081651f4624002c2d24d1e21ecc69ff73c06bae2eeabecd91a9eaf12964a"
+        },
+        {
+          "version": "10b4f586f2d02e732bc7ca221e382f0293050cc8",
+          "date": "2026-12-28T04:37:20Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-10b4f586f2d02e732bc7ca221e382f0293050cc8-cff32034e0f5.ipa",
+          "size": 10462459,
+          "buildVersion": "5",
+          "sha256": "cff32034e0f5be97e30a9c92500e1d6e40079fcddc6ff881804056b43516d2a1"
+        },
         {
           "version": "4b1f23360bc30b2601f19d58e99b731afcb535c4",
           "date": "2026-12-28T04:23:22Z",
