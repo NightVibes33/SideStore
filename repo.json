@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit f03fc0582213f75aac22682458c2dbc45e4cd355. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit b01b898171d8a77f896e3615643e0f678f384d62. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -35,6 +35,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.filza5-bf3fb815bd7a.png",
       "category": "Exploit",
       "versions": [
+        {
+          "version": "3.7.3",
+          "date": "2026-12-28T03:53:50Z",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7.3/FilzaJailed27.ipa",
+          "size": 21333602,
+          "buildVersion": "8",
+          "sha256": "15cb087666dd9bf4b52a386b275031a27fbc4038d28c7b3f1d9497a90560c484"
+        },
         {
           "version": "3.7.2",
           "date": "2026-12-28T03:30:45Z",
@@ -2092,6 +2100,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "4b1f23360bc30b2601f19d58e99b731afcb535c4",
+          "date": "2026-12-28T04:23:22Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-4b1f23360bc30b2601f19d58e99b731afcb535c4-cea458005232.ipa",
+          "size": 10462516,
+          "buildVersion": "5",
+          "sha256": "cea458005232cebb2e0a4b074f345ad7dc0a42ef6b7188ebb010489a3ff3607d"
+        },
+        {
+          "version": "3f31af34900ea3ea703cfa60d63cf7899631ff16",
+          "date": "2026-12-28T04:14:11Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-3f31af34900ea3ea703cfa60d63cf7899631ff16-450657af236b.ipa",
+          "size": 10461682,
+          "buildVersion": "4",
+          "sha256": "450657af236b737dac2099ab7330d21a572c69c4d21b92d06e4a37973ff981f7"
+        },
         {
           "version": "534db9ed9f98c31525a912b77de0a6e27979b899",
           "date": "2026-12-27T21:43:28Z",
@@ -4535,6 +4559,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pxx917144686.App-2f9f54d5a495.png",
       "category": "Tools",
       "versions": [
+        {
+          "version": "3.3.5",
+          "date": "2026-12-28T04:15:36Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.5/APP_3.4.5.ipa",
+          "size": 69128217,
+          "buildVersion": "1",
+          "sha256": "fd7aa1e4244a0917be7c2ef42507037312c2812cde88783dc8847cbefa6b2844"
+        },
         {
           "version": "3.3.4",
           "date": "2026-12-26T09:57:05Z",
@@ -28158,6 +28190,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "v0.3.30",
+          "date": "2026-12-28T04:27:03Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
+          "size": 447767867,
+          "buildVersion": "330",
+          "sha256": "258c344a07540876ceccacab9577ada3f82739b8e383059bbbd1f55d8dc68466"
+        },
         {
           "version": "206f98e7051f018801b2ee6bc741b2e9c410301a",
           "date": "2026-12-27T23:19:03Z",
