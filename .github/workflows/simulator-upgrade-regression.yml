@@ -1,0 +1,70 @@
+name: Disposable populated SideStore upgrade simulator
+on:
+  push:
+    branches: [audit/simulator-upgrade-regression]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: sidestore-upgrade-simulator
+  cancel-in-progress: false
+jobs:
+  regression:
+    runs-on: xcode-27
+    timeout-minutes: 110
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: candidate
+          submodules: recursive
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 75ea9febb88748af3208eee8847e3ab754f04346
+          path: baseline
+          submodules: recursive
+          persist-credentials: false
+      - name: Select disposable real iPhone simulator
+        run: |
+          set -euo pipefail
+          mkdir -p "$GITHUB_WORKSPACE/upgrade-results"
+          test "$(uname -m)" = arm64
+          xcodebuild -version | tee upgrade-results/toolchain.txt
+          xcrun simctl list runtimes -j > "$RUNNER_TEMP/sim-runtimes.json"
+          xcrun simctl list devicetypes -j > "$RUNNER_TEMP/sim-types.json"
+          xcrun simctl list devices available -j > "$RUNNER_TEMP/sim-devices.json"
+          python3 candidate/scripts/tests/favorites-simulator/select-disposable.py | tee upgrade-results/simulator.txt
+      - name: Build and test published baseline then candidate in same simulator
+        run: |
+          bash candidate/scripts/tests/upgrade-simulator/run.sh
+      - name: Export actual XCTest screenshots and dispose only owned simulator
+        if: always()
+        run: |
+          set +e
+          mkdir -p upgrade-results/screenshots
+          for result in upgrade-results/*.xcresult; do
+            [ -d "$result" ] || continue
+            name="$(basename "$result" .xcresult)"
+            mkdir -p "upgrade-results/screenshots/$name"
+            xcrun xcresulttool export attachments --path "$result" --output-path "upgrade-results/screenshots/$name" > "upgrade-results/$name-attachment-export.log" 2>&1
+            xcrun xcresulttool get test-results summary --path "$result" > "upgrade-results/$name-summary.json" 2>&1
+          done
+          if [ -f "$RUNNER_TEMP/created-smoke-uuid" ]; then
+            udid="$(cat "$RUNNER_TEMP/created-smoke-uuid")"
+            xcrun simctl io "$udid" screenshot upgrade-results/screenshots/final-screen.png
+            xcrun simctl shutdown "$udid"
+            xcrun simctl delete "$udid"
+          fi
+          exit 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: populated-upgrade-simulator-results
+          path: upgrade-results/
+          if-no-files-found: error
+      - name: Require real checkpoint screenshots on successful run
+        if: success()
+        run: |
+          test "$(find upgrade-results/screenshots -type f \( -name '*.png' -o -name '*.jpg' -o -name '*.jpeg' \) | wc -l | tr -d ' ')" -ge 10
