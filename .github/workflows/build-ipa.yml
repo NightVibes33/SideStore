@@ -1,0 +1,145 @@
+name: Build unsigned SideStore IPA (Linux ARM64)
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - audit/install-ui-context-fix
+permissions:
+  contents: read
+concurrency:
+  group: sidestore-linux-ipa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  archive:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 60
+    steps:
+      - name: Checkout producing commit and required submodules
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Verify checkout and derive nightly version
+        id: metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -f AltStore.xcodeproj/project.pbxproj
+          test -f AltStore.xcodeproj/xcshareddata/xcschemes/SideStore.xcscheme
+          for dir in AltStore SideStore Shared AltWidget SideBackup Dependencies/minimuxer Dependencies/SideSign; do
+            test -d "$dir"
+          done
+          test -f AltStore.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+          python3 scripts/tests/themed-icons/check.py
+          version=$(awk '/^MARKETING_VERSION = / {print $3}' Build.xcconfig)
+          test -n "$version"
+          nightly=$(python3 scripts/ci/workflow.py compute-normalized "$version" "$GITHUB_RUN_NUMBER" "$(git rev-parse --short HEAD)")
+          echo "version=$nightly" >> "$GITHUB_OUTPUT"
+
+      - name: Archive SideStore in the Xcode guest
+        id: xcode
+        uses: owngoal-dev/xcodebuild-linux-action-arm64@main
+        with:
+          prepare-swiftpm: "true"
+          toolchain-tag: "toolchain-xcode-27.3"
+          toolchain-sha256: "c04a30720cd197c880d288b67346fccc023b634e8106d0053c4f115c22db745d"
+          toolchain-extras-sha256: "d3fcf4389ee0edd6821f0884a521d584800cf27ec87fbd7c8c39c7f52e9a3576"
+          timeout: "3000"
+          command: |
+            set -eu
+            cd /work/workspace
+            mkdir -p build/logs
+            xcodebuild -version
+            xcodebuild archive \
+              -project AltStore.xcodeproj \
+              -scheme SideStore \
+              -configuration Release \
+              -sdk iphoneos \
+              -destination 'generic/platform=iOS' \
+              -clonedSourcePackagesDirPath /work/SourcePackages \
+              -archivePath "$PWD/SideStore.xcarchive" \
+              MARKETING_VERSION='${{ steps.metadata.outputs.version }}' \
+              IPHONEOS_DEPLOYMENT_TARGET=15.0 \
+              CODE_SIGNING_ALLOWED=NO \
+              CODE_SIGNING_REQUIRED=NO \
+              CODE_SIGN_IDENTITY="" \
+              ARCHS=arm64 \
+              ONLY_ACTIVE_ARCH=NO \
+              DEBUG_INFORMATION_FORMAT=dwarf-with-dsym \
+              > build/logs/archive.log 2>&1 || { cat build/logs/archive.log; exit 1; }
+            tail -n 50 build/logs/archive.log
+            test -d "$PWD/SideStore.xcarchive/Products/Applications/SideStore.app"
+
+      - name: Package actual archive without signing
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="$GITHUB_WORKSPACE/SideStore.xcarchive"
+          app="$archive/Products/Applications/SideStore.app"
+          test -d "$archive"
+          test -d "$app"
+          test -s "$app/Info.plist"
+          test -s "$app/SideStore"
+          mkdir -p build/Payload
+          test ! -e build/Payload/SideStore.app
+          cp -a "$app" build/Payload/SideStore.app
+          (cd build && zip -q -r -y SideStore-unsigned.ipa Payload)
+          test -s build/SideStore-unsigned.ipa
+          unzip -tq build/SideStore-unsigned.ipa
+          unzip -l build/SideStore-unsigned.ipa > build/logs/ipa-contents.txt
+          grep -F 'Payload/SideStore.app/Info.plist' build/logs/ipa-contents.txt
+
+      - name: Verify nightly identity, resources, and embedded targets
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/ci/check_nightly_payload.py build/SideStore-unsigned.ipa --commit "$GITHUB_SHA" --run-number "$GITHUB_RUN_NUMBER"
+          python3 scripts/tests/themed-icons/check.py --ipa build/SideStore-unsigned.ipa
+          python3 - <<'PY'
+          import pathlib, zipfile
+          root = 'Payload/SideStore.app/'
+          with zipfile.ZipFile('build/SideStore-unsigned.ipa') as z:
+              entries = {i.filename: i for i in z.infolist()}
+              for resource in ('Assets.car', 'AltIcons.plist', 'Permissions.plist', 'Silence.m4a', 'SideStore.conf', 'SideBackup.ipa'):
+                  assert root + resource in entries and entries[root + resource].file_size > 0, f"Missing resource: {resource}"
+              assert any(n.startswith(root + 'AltStore.momd/') and n.endswith('.mom') and i.file_size > 0 for n,i in entries.items()), 'Missing compiled Core Data model'
+              required = ['Authentication.storyboardc','Settings.storyboardc','Sources.storyboardc','LaunchScreen.storyboardc','Main.storyboardc','AppBannerView.nib','InstalledAppsCollectionHeaderView.nib','UpdateCollectionViewCell.nib','NewsCollectionViewCell.nib','AboutPatreonHeaderView.nib','SettingsHeaderFooterView.nib','SourceHeaderView.nib']
+              for resource in required:
+                  assert any(resource in pathlib.PurePosixPath(n[len(root):]).parts and i.file_size > 0 for n,i in entries.items() if n.startswith(root)), f"Missing compiled resource: {resource}"
+          print('PASS: host resources, Core Data, storyboards and views present')
+          PY
+
+      - name: Preserve debug symbols and checksum
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s SideStore.xcarchive/dSYMs/SideStore.app.dSYM/Contents/Resources/DWARF/SideStore
+          (cd SideStore.xcarchive && zip -q -r -y "$GITHUB_WORKSPACE/build/SideStore.dSYMs.zip" dSYMs)
+          test -s build/SideStore.dSYMs.zip
+          (cd build && sha256sum SideStore-unsigned.ipa SideStore.dSYMs.zip > SHA256SUMS.txt && sha256sum -c SHA256SUMS.txt)
+      - name: Upload verified unsigned IPA and checksum
+        uses: actions/upload-artifact@v4
+        with:
+          name: SideStore-unsigned-${{ github.sha }}
+          path: |
+            build/SideStore-unsigned.ipa
+            build/SHA256SUMS.txt
+            build/SideStore.dSYMs.zip
+          if-no-files-found: error
+      - name: Preserve build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: SideStore-linux-build-logs
+          path: build/logs/
+          if-no-files-found: ignore
+      - name: Unmount Xcode guest workspace
+        if: always() && steps.xcode.outputs.cleanup != ''
+        shell: bash
+        env:
+          CLEANUP: ${{ steps.xcode.outputs.cleanup }}
+        run: bash "$CLEANUP"
