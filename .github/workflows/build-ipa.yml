@@ -54,6 +54,18 @@ jobs:
             cd /work/workspace
             mkdir -p build/logs
             xcodebuild -version
+            # The Linux-backed guest is case-sensitive. The existing package uses
+            # lowercase <openssl/...> includes but the pinned iOS XCFramework is
+            # named OpenSSL.framework. Expose only its actual headers, unchanged.
+            headers=/work/SourcePackages/artifacts/remotepairingkit/OpenSSL/OpenSSL.xcframework/ios-arm64/OpenSSL.framework/Headers
+            if [ -s "$headers/openssl/ssl.h" ]; then
+              headers="$headers/openssl"
+            fi
+            test -s "$headers/ssl.h"
+            test -s "$headers/crypto.h"
+            mkdir -p build/openssl-include
+            ln -s "$headers" build/openssl-include/openssl
+            test -s build/openssl-include/openssl/ssl.h
             xcodebuild archive \
               -project AltStore.xcodeproj \
               -scheme SideStore \
@@ -68,6 +80,7 @@ jobs:
               CODE_SIGNING_REQUIRED=NO \
               CODE_SIGN_IDENTITY="" \
               ARCHS=arm64 \
+              HEADER_SEARCH_PATHS='$(inherited) /work/workspace/build/openssl-include' \
               ONLY_ACTIVE_ARCH=NO \
               DEBUG_INFORMATION_FORMAT=dwarf-with-dsym \
               > build/logs/archive.log 2>&1 || { cat build/logs/archive.log; exit 1; }
