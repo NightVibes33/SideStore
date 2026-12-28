@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit af0b8b3d9d536fa6dc0d001aec53de2c99a2332a. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit a10cd58dbdee7ccf8b672976b8b0099061527397. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -566,6 +566,22 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "v1.1.0a",
+          "date": "2026-12-28T06:47:09Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.0a/lara-f2.ipa",
+          "size": 12439860,
+          "buildVersion": "42",
+          "sha256": "5227d8e0dd150bbd9e168512ac65add271e693e7d7673eb152b6b169573d72bb"
+        },
+        {
+          "version": "v1.0.40",
+          "date": "2026-12-28T06:40:46Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.40/lara-f2.ipa",
+          "size": 12437371,
+          "buildVersion": "41",
+          "sha256": "be74a2bd82983c0dcf0918ac021d2798269c94eb3c5ee59dddea1e4e5e48e695"
+        },
+        {
           "version": "v1.0.39",
           "date": "2026-12-28T06:33:33Z",
           "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.39/lara-f2.ipa",
@@ -840,6 +856,22 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "v0.3.23",
+          "date": "2026-12-28T07:02:01Z",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.23/DroidDeck.ipa",
+          "size": 5400131,
+          "buildVersion": "300",
+          "sha256": "addafa511cf2cdf2907e102ce720ec39c11f004e57acb6ba1912d3a3f9ba907e"
+        },
+        {
+          "version": "d0882fb9ad92280d5458683fb3c745cd0ab1e716",
+          "date": "2026-12-28T06:41:41Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d0882fb9ad92280d5458683fb3c745cd0ab1e716-ae62b3cdd48f.ipa",
+          "size": 5400126,
+          "buildVersion": "298",
+          "sha256": "ae62b3cdd48f79e5a7207cd68294baab29f66a507db35d64a324ebd6109dec9b"
+        },
         {
           "version": "8a24f26fd2d535a7286d42947bb03a7d3d65613c",
           "date": "2026-12-27T22:19:54Z",
@@ -2156,6 +2188,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "17874bfdd74cc802035f8fcebfd76b4c654ae5b6",
+          "date": "2026-12-28T07:07:04Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-17874bfdd74cc802035f8fcebfd76b4c654ae5b6-98718fbea667.ipa",
+          "size": 10494329,
+          "buildVersion": "5",
+          "sha256": "98718fbea667ccc7d7638d44909227adb5e4857a139eb8bca669fe8646b0b1b9"
+        },
         {
           "version": "v1.0.8",
           "date": "2026-12-28T06:36:44Z",
