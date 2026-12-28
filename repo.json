@@ -4,7 +4,7 @@
   "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/refs/heads/temp/rypo-source-fix/repo.json",
   "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/ry0_.jpg",
   "website": "https://github.com/Sami-Wali/ryP0-repository",
-  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit ff29257059b2f2653f1ba37d0d87ed8d64b23026. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
+  "description": "SideStore-compatible metadata snapshot from Sami-Wali/ryP0-repository, commit af0b8b3d9d536fa6dc0d001aec53de2c99a2332a. Original catalog presentation, identities and release links are attributed to the source publisher. Missing app descriptions use the explicitly linked public GitHub project's published description when verified; enriched entries identify their descriptionSource. This copy does not host binaries.",
   "apps": [
     {
       "name": "HotCards",
@@ -565,6 +565,46 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.roooot.lara-1da01a2bab34.png",
       "category": "Exploit",
       "versions": [
+        {
+          "version": "v1.0.39",
+          "date": "2026-12-28T06:33:33Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.39/lara-f2.ipa",
+          "size": 12407935,
+          "buildVersion": "40",
+          "sha256": "f6e46328025651f0ce4f486e33229cf72727e848b914964ac7858cd070506662"
+        },
+        {
+          "version": "v1.0.38",
+          "date": "2026-12-28T06:21:25Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.38/lara-f2.ipa",
+          "size": 12329139,
+          "buildVersion": "39",
+          "sha256": "4ee50949baa959bdfc609554585898ca143c6fb275a4e8f8a2f304d15da6c6f7"
+        },
+        {
+          "version": "v1.0.37",
+          "date": "2026-12-28T06:07:42Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.37/lara-f2.ipa",
+          "size": 12329031,
+          "buildVersion": "38",
+          "sha256": "280703083fa67d7f47931c0a65d3276dbcc9da66c9a03f5e525089a5359bee42"
+        },
+        {
+          "version": "v1.0.36",
+          "date": "2026-12-28T05:52:40Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.36/lara-f2.ipa",
+          "size": 12326795,
+          "buildVersion": "37",
+          "sha256": "00252ff62599a4b486cf061f7684b3e2ce8c78f03ed3b34e7b82f582edc62aaf"
+        },
+        {
+          "version": "v1.0.35",
+          "date": "2026-12-28T05:44:31Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.35/lara-f2.ipa",
+          "size": 12326415,
+          "buildVersion": "36",
+          "sha256": "35a5023a54cdfcc0f5505e72c21cdf3087a6877ed88ac1ecd2debb4edca993e2"
+        },
         {
           "version": "v1.0.34",
           "date": "2026-12-28T05:36:10Z",
@@ -2116,6 +2156,30 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
       "category": "Sideloading",
       "versions": [
+        {
+          "version": "v1.0.8",
+          "date": "2026-12-28T06:36:44Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.8/3uFPSync-iOS-1.0.8-unsigned.ipa",
+          "size": 10494332,
+          "buildVersion": "5",
+          "sha256": "0b6d08e36b53e3588ff3aae1d3e7596f24ca9f0eff1c7be0139ead6787b169bf"
+        },
+        {
+          "version": "2b396adac09b14aa505a2dd3caaf620f6d714567",
+          "date": "2026-12-28T06:10:21Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-2b396adac09b14aa505a2dd3caaf620f6d714567-0b6d08e36b53.ipa",
+          "size": 10494332,
+          "buildVersion": "5",
+          "sha256": "0b6d08e36b53e3588ff3aae1d3e7596f24ca9f0eff1c7be0139ead6787b169bf"
+        },
+        {
+          "version": "005d23683d27cd06a5afd24c5dd1638e9ea2665a",
+          "date": "2026-12-28T05:51:08Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-005d23683d27cd06a5afd24c5dd1638e9ea2665a-7f0fc13aba62.ipa",
+          "size": 10494306,
+          "buildVersion": "5",
+          "sha256": "7f0fc13aba62b3f665eb3b2c38cc37362aa06448374f36f7643e39a3e762ad93"
+        },
         {
           "version": "b7a21a6759bd36758c2d98949537e009223e1596",
           "date": "2026-12-28T05:00:39Z",
@@ -28238,6 +28302,14 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.willfaust.madeora-29054bb5d167.png",
       "category": "EMU",
       "versions": [
+        {
+          "version": "1f8d9b02e943d7c5a1eda4c80bb334bf7a396d09",
+          "date": "2026-12-28T05:29:53Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-1f8d9b02e943d7c5a1eda4c80bb334bf7a396d09-d98d776c7eb9.ipa",
+          "size": 291233711,
+          "buildVersion": "330",
+          "sha256": "d98d776c7eb935456fd2125a8bff8b215b4ba52d63dadd4650db6faef289abb7"
+        },
         {
           "version": "v0.3.30",
           "date": "2026-12-28T04:27:03Z",
