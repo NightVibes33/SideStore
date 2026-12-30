@@ -1,0 +1,256 @@
+{
+  "name": "jinsb",
+  "identifier": "com.34306.jinsb",
+  "sourceURL": "https://raw.githubusercontent.com/NightVibes33/SideStore/main/sources/jinsb.json",
+  "subtitle": "SpringBoard tweaks and tools for iOS 27",
+  "description": "jinsb bundles SpringBoard tweaks and tools for iOS 27. Install the IPA directly with a signing tool that preserves arm64e. LiveContainer is not supported.",
+  "iconURL": "https://raw.githubusercontent.com/34306/jinsb/main/jinsb/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+  "website": "https://github.com/34306/jinsb",
+  "tintColor": "#6B46C1",
+  "featuredApps": [
+    "com.34306.jinsb"
+  ],
+  "apps": [
+    {
+      "name": "jinsb",
+      "bundleIdentifier": "com.34306.jinsb",
+      "developerName": "34306",
+      "subtitle": "SpringBoard tweaks and injection tools for iOS 27",
+      "localizedDescription": "A collection of SpringBoard tweaks and tools, including NetHUD, 2nd, MilkyWay, Atria, Dock5, DuoMirror, and Cylinder. Install the IPA directly; LiveContainer is not supported.",
+      "iconURL": "https://raw.githubusercontent.com/34306/jinsb/main/jinsb/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#6B46C1",
+      "category": "utilities",
+      "beta": false,
+      "version": "1.0.10",
+      "versionDate": "2026-12-30T22:46:39Z",
+      "versionDescription": "Please update from 1.0.9.\n• Fixes a SpringBoard crash that came with 1.0.9: with MilkyWay on, it could happen when unlocking the phone\n• Atria: the sliders in the editor are much faster\nTested on iPhone Duo (27.2.1): injection, the code path of that crash, Atria sliders, Open in Window. Not tested on other devices.\nDoes not work in LiveContainer. Install the IPA directly.",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.10/jinsb.ipa",
+      "size": 2931514,
+      "versions": [
+        {
+          "version": "1.0.10",
+          "date": "2026-12-30T22:46:39Z",
+          "localizedDescription": "Please update from 1.0.9.\n• Fixes a SpringBoard crash that came with 1.0.9: with MilkyWay on, it could happen when unlocking the phone\n• Atria: the sliders in the editor are much faster\nTested on iPhone Duo (27.2.1): injection, the code path of that crash, Atria sliders, Open in Window. Not tested on other devices.\nDoes not work in LiveContainer. Install the IPA directly.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.10/jinsb.ipa",
+          "size": 2931514,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.9",
+          "date": "2026-12-30T22:04:41Z",
+          "localizedDescription": "Superseded by 1.0.10: this version can crash SpringBoard when MilkyWay is on.\n• Atria: opening the \"Homescreen Pages\" editor no longer crashes, and its settings open\n• MilkyWay: \"Open in Window\" in the icon menu works on iOS 27\n• Settings: a copy is kept and restored if iOS loses them (not the settings made inside Atria)\n• 2nd: clocks that already show seconds\n• NetHUD: top offset up to 80\n• Clearer messages for LiveContainer and for Cydia/Sileo repos, which do not work\nTested on iPhone Duo (27.2.1): injection, Atria editor, Open in Window, settings restore. Not tested: 2nd with seconds, the new NetHUD range, other devices.\nDoes not work in LiveContainer. Install the IPA directly.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.9/jinsb.ipa",
+          "size": 2930505,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.8",
+          "date": "2026-12-30T17:18:37Z",
+          "localizedDescription": "iOS 27.0 - 27.2.1. One file for every device.\n• Fixed \"template read_template identity mismatch\" (#33). Some signing tools change or drop the model files, so they are now inside the binary too.\nTested on iPhone Duo (27.1) only, also with the model files removed.\njinsb.ipa is unsigned, built from 412cb45. Sign it with a tool that keeps arm64e.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
+          "size": 2924640,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.7",
+          "date": "2026-12-30T17:01:28Z",
+          "localizedDescription": "iOS 27.0 - 27.2.1. One file for every device.\n• Fixed a freeze when Inject is tapped again while the tweaks are already running (#2).\n• 2nd works with clocks written with a dot, like 17.48 (#26).\n• Button to share the log file from the Log tab.\n• Simplified Chinese (#27).\nTweaks stay only while the app is open in the background. A respring or closing the app removes them.\nTested on iPhone Duo (27.1) only. The second-Inject message itself was not tapped through.\njinsb.ipa is unsigned, built from 2a425ef. Sign it with a tool that keeps arm64e.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.7/jinsb.ipa",
+          "size": 2805268,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.6",
+          "date": "2026-12-30T16:48:05Z",
+          "localizedDescription": "iOS 27.0 - 27.2.1. One file for every device.\nFixed since 1.0.5\n• \"SpringBoard thread list (1 regular threads)\" (#1, #10, #19): on A15 - A17 phones a thread of another kind stays as SpringBoard's second thread, also after an earlier Inject of the same boot, so waiting never helped. It is now stepped over after 8 seconds (1.0.4 and 1.0.5 waited 40).\nConfirmed by users: iPhone 16 Pro and 16 Pro Max (27.2.1), iPhone 15 Pro Max, iPhone 14 Pro (27.0.1), iPhone 11 Pro.\nOpen: freezes during or after Inject on iPhone 15 / 15 Pro Max / 16 with 27.0.1 (#2, #10, #22). Not understood yet.\nTested here on an iPhone Duo with iOS 27.1 only; the stepping-over itself does not come up on that phone.\njinsb.ipa is an unsigned Debug build from f76dc0c; sign it with a tool that keeps both slices of the binary. The unsigned file itself was not installed on a device.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.6/jinsb.ipa",
+          "size": 2792905,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.5",
+          "date": "2026-12-30T16:42:37Z",
+          "localizedDescription": "iOS 27.0 - 27.2.1. One file for every device.\nFixed since 1.0.4\n• \"thread port ... leads to ... - not a thread\" on the iPad Air 5 (M1, #20): the app expected a kernel thread at a 16-byte aligned address; they are 8-byte aligned. If the check still fails the message now carries what is needed to see why.\nConfirmed by users: iPhone 16 Pro and 16 Pro Max (27.2.1), iPhone 15 Pro Max, iPhone 14 Pro (27.0.1), iPhone 11 Pro.\nOpen: the phone froze after Inject with 1.0.3 on an iPhone 15 and once on an iPhone 15 Pro Max (27.0.1; #2, #10); the same 15 Pro Max later injected fine with only Cylinder switched on. Which tweak was on at the freeze is not known yet. If a phone freezes, switch 2nd, NetHUD and MilkyWay off in the Tweaks tab before the next Inject, and please say which were on.\nTested here on an iPhone Duo with iOS 27.1 only. The iPad fix has not run on an iPad.\njinsb.ipa is an unsigned Debug build from 2c14440; sign it with a tool that keeps both slices of the binary. The unsigned file itself was not installed on a device.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.5/jinsb.ipa",
+          "size": 2792898,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-12-30T16:40:15Z",
+          "localizedDescription": "iOS 27.0 - 27.2.1. One file for every device.\nFixed since 1.0.3\n• \"SpringBoard thread list (1 regular threads)\" (#19): right after a respring SpringBoard has short-lived threads among its first ones, and Inject gave up after 30 seconds of waiting for them to go. It now waits up to a minute and says so; a thread that still stays is stepped over. After a respring, wait a little before you tap Inject.\nConfirmed by users on 1.0.3: iPhone 16 Pro and 16 Pro Max (27.2.1), iPhone 14 Pro (27.0.1), iPhone 11 Pro.\nOpen: two reports of the phone freezing after Inject with 1.0.3 (iPhone 15 and iPhone 15 Pro Max, 27.0.1; #2, #10). Not understood yet. If that happens, please send jinsb_log.txt from the app's folder in the Files app after the restart.\nTested here on an iPhone Duo with iOS 27.1 only, including an Inject shortly after a respring. The longer wait itself did not come up in that run.\njinsb.ipa is an unsigned Debug build from d2d76f5; sign it with a tool that keeps both slices of the binary. The unsigned file itself was not installed on a device.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.4/jinsb.ipa",
+          "size": 2793031,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.3",
+          "date": "2026-12-30T16:26:35Z",
+          "localizedDescription": "iOS 27.0 - 27.2.1. One file for every device.\nFixed since 1.0.2\n• \"read of 0x... refused\" followed by \"own proc / task not found\" (#10): the check added in 1.0.1 against reads outside kernel memory overflowed on phones whose kernel heap lies near the top of the address space, and refused good addresses. 1.0.1 and 1.0.2 cannot inject on those phones; use this version.\n• \"saved thread_ro not found on the helper's kernel stack\" on iPhone 15 with 27.0.1 (#2): the stack frame is now recognised by four of its five neighbours when exactly one place matches.\nEverything of 1.0.1 and 1.0.2 is included.\nTested on an iPhone Duo with iOS 27.1 only. The fixes for other devices come from the logs in the issues; none of them has run on such a device here. If Inject fails, please post the whole Log tab.\njinsb.ipa is an unsigned Debug build from 5f2e315; sign it with a tool that keeps both slices of the binary. The unsigned file itself was not installed on a device.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.3/jinsb.ipa",
+          "size": 2792278,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-30T16:24:03Z",
+          "localizedDescription": "Superseded by 1.0.3, which has the same change for the iPhone 16 Pro and fixes a safety check that refuses good addresses on some A13 - A17 phones.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.2/jinsb.ipa",
+          "size": 2791474,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-30T16:15:51Z",
+          "localizedDescription": "Superseded by 1.0.3: a safety check added here refuses good addresses on some A13 - A17 phones, so Inject fails there with \"read of 0x... refused\".",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.1/jinsb.ipa",
+          "size": 2791153,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0",
+          "date": "2026-12-30T15:01:41Z",
+          "localizedDescription": "iOS 27.0 - 27.2.1.\nTweaks included\n• NetHUD, 2nd, MilkyWay, Atria, Dock5, DuoMirror, Cylinder.\nSources tab\n• Add a source by its address, browse its tweaks, install, update and remove them.\n• Installed tweaks appear in the Tweaks tab with a switch and their settings.\n• A built-in source with three tweaks: ClearDock, LabelFade, NoPageDots.\n• source_template/ and tools/make_source.py build a source of your own.\nVersion:\n• jinsb-x1.ipa: for devices whose CPU type is arm64e.x1. iPhone Duo and iPhone 18 Pro/ Pro Max.\n• jinsb.ipa: plain arm64e, for every other device.\nTested on the iPhone Duo.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0/jinsb.ipa",
+          "size": 2036253,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "jinsb 1.0.10",
+      "identifier": "jinsb-release-1.0.10",
+      "caption": "Fixes a SpringBoard crash that came with 1.0.9: with MilkyWay on, it could happen when unlocking the phone",
+      "date": "2026-12-30T22:46:39Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": true,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.10",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.9",
+      "identifier": "jinsb-release-1.0.9",
+      "caption": "Atria: opening the \"Homescreen Pages\" editor no longer crashes, and its settings open",
+      "date": "2026-12-30T22:04:41Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.9",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.8",
+      "identifier": "jinsb-release-1.0.8",
+      "caption": "Fixed \"template read_template identity mismatch\" (#33). Some signing tools change or drop the model files, so they are now inside the binary too.",
+      "date": "2026-12-30T17:18:37Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.8",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.7",
+      "identifier": "jinsb-release-1.0.7",
+      "caption": "Fixed a freeze when Inject is tapped again while the tweaks are already running (#2).",
+      "date": "2026-12-30T17:01:28Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.7",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.6",
+      "identifier": "jinsb-release-1.0.6",
+      "caption": "Fixed since 1.0.5",
+      "date": "2026-12-30T16:48:05Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.6",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.5",
+      "identifier": "jinsb-release-1.0.5",
+      "caption": "Fixed since 1.0.4",
+      "date": "2026-12-30T16:42:37Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.5",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.4",
+      "identifier": "jinsb-release-1.0.4",
+      "caption": "Fixed since 1.0.3",
+      "date": "2026-12-30T16:40:15Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.4",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.3",
+      "identifier": "jinsb-release-1.0.3",
+      "caption": "Fixed since 1.0.2",
+      "date": "2026-12-30T16:26:35Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.3",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.2",
+      "identifier": "jinsb-release-1.0.2",
+      "caption": "Superseded by 1.0.3, which has the same change for the iPhone 16 Pro and fixes a safety check that refuses good addresses on some A13 - A17 phones.",
+      "date": "2026-12-30T16:24:03Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.2",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.1",
+      "identifier": "jinsb-release-1.0.1",
+      "caption": "Superseded by 1.0.3: a safety check added here refuses good addresses on some A13 - A17 phones, so Inject fails there with \"read of 0x... refused\".",
+      "date": "2026-12-30T16:15:51Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.1",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0",
+      "identifier": "jinsb-release-1.0",
+      "caption": "Tweaks included",
+      "date": "2026-12-30T15:01:41Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0",
+      "appID": "com.34306.jinsb"
+    }
+  ]
+}
+
