@@ -21,12 +21,57 @@
       "tintColor": "#6B46C1",
       "category": "utilities",
       "beta": false,
-      "version": "1.0.10",
-      "versionDate": "2026-12-30T22:46:39Z",
-      "versionDescription": "Please update from 1.0.9.\n• Fixes a SpringBoard crash that came with 1.0.9: with MilkyWay on, it could happen when unlocking the phone\n• Atria: the sliders in the editor are much faster\nTested on iPhone Duo (27.2.1): injection, the code path of that crash, Atria sliders, Open in Window. Not tested on other devices.\nDoes not work in LiveContainer. Install the IPA directly.",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.10/jinsb.ipa",
-      "size": 2931514,
+      "version": "2.0",
+      "versionDate": "2026-12-31T03:48:21Z",
+      "versionDescription": "• Tweaks inside apps: tap Inject on the Log tab, then choose the app in the Apps tab and tap Inject there. It lasts until the app is closed\n• Included: Facebook Plus Lite, YouTube Lite, X Lite and TikTok Lite (no ads)\n• The injection no longer freezes and reboots the phone when iOS asks for the CPU time of jinsb at the wrong moment. Earlier versions can do that, please update\n• The log no longer fills up with the same line, and starts again at 4 MB (#65)\nDo not close jinsb while it is injecting: the next injection can then reboot the phone.\nTested on iPhone Duo (27.1): injection, also with that freeze provoked on purpose, and entering the four apps from a cold start.\nApp versions: Facebook 590.1, YouTube 21.50.4, X 12.52, TikTok 48.2.\nNot tested: other devices and iOS versions, ads in the middle of YouTube videos, YouTube in the background, Facebook stories.",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
+      "size": 3742502,
       "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-31T03:48:21Z",
+          "localizedDescription": "• Tweaks inside apps: tap Inject on the Log tab, then choose the app in the Apps tab and tap Inject there. It lasts until the app is closed\n• Included: Facebook Plus Lite, YouTube Lite, X Lite and TikTok Lite (no ads)\n• The injection no longer freezes and reboots the phone when iOS asks for the CPU time of jinsb at the wrong moment. Earlier versions can do that, please update\n• The log no longer fills up with the same line, and starts again at 4 MB (#65)\nDo not close jinsb while it is injecting: the next injection can then reboot the phone.\nTested on iPhone Duo (27.1): injection, also with that freeze provoked on purpose, and entering the four apps from a cold start.\nApp versions: Facebook 590.1, YouTube 21.50.4, X 12.52, TikTok 48.2.\nNot tested: other devices and iOS versions, ads in the middle of YouTube videos, YouTube in the background, Facebook stories.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
+          "size": 3742502,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.14",
+          "date": "2026-12-31T03:10:45Z",
+          "localizedDescription": "• SpringBoard no longer freezes and restarts when jinsb is closed or killed while a tweak is running\n• the injection holds a kernel lock for a shorter time: a phone could freeze and reboot in that moment. This makes it less likely, it does not rule it out\nTested on iPhone Duo (27.1): injection, and killing jinsb inside a running hook (SpringBoard went on, the next injection worked).\nNot tested: other devices and iOS versions.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.14/jinsb.ipa",
+          "size": 2936892,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.13",
+          "date": "2026-12-31T02:29:30Z",
+          "localizedDescription": "• Atria: no more errors from the floating dock on iOS 27, which filled the log and could make the phone slow (#59)\nTested: injection, and locking the phone with Atria on, on iPhone Duo (27.1).\nNot tested: the slowdown itself, it did not happen on the test device.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.13/jinsb.ipa",
+          "size": 2936117,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.12",
+          "date": "2026-12-31T02:14:20Z",
+          "localizedDescription": "• iOS betas: 27.0 beta 3 to beta 8, and the 27.2 betas. 27.0 beta 1 and beta 2 are not supported.\n• NetHUD: the line at the top no longer disappears after locking the phone (#57)\n• MilkyWay: windows are no longer upside down in landscape (#54)\n• Respring tries a second time by itself\nTested: injection, NetHUD and MilkyWay on iPhone Duo (27.1).\nNot tested: on a device with a beta (only checked against the kernels of every beta), the lock and landscape fixes on a normal iPhone, the second respring.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.12/jinsb.ipa",
+          "size": 2936067,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "1.0.11",
+          "date": "2026-12-30T23:26:52Z",
+          "localizedDescription": "• Script tweaks from sources that draw with colors or paths (for example DuoBar) crashed SpringBoard on newer iPhones. That was a bug in jinsb, fixed\n• The log lists the stored settings\nTested on iPhone Duo (27.2.1): injection and a script that draws 60 shapes. DuoBar itself was not run. Not tested on other devices.\nDoes not work in LiveContainer. Install the IPA directly.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.11/jinsb.ipa",
+          "size": 2933478,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
         {
           "version": "1.0.10",
           "date": "2026-12-30T22:46:39Z",
@@ -131,13 +176,68 @@
   ],
   "news": [
     {
+      "title": "jinsb 2.0",
+      "identifier": "jinsb-release-2.0",
+      "caption": "Tweaks inside apps: tap Inject on the Log tab, then choose the app in the Apps tab and tap Inject there. It lasts until the app is closed",
+      "date": "2026-12-31T03:48:21Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": true,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.0",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.14",
+      "identifier": "jinsb-release-1.0.14",
+      "caption": "SpringBoard no longer freezes and restarts when jinsb is closed or killed while a tweak is running",
+      "date": "2026-12-31T03:10:45Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.14",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.13",
+      "identifier": "jinsb-release-1.0.13",
+      "caption": "Atria: no more errors from the floating dock on iOS 27, which filled the log and could make the phone slow (#59)",
+      "date": "2026-12-31T02:29:30Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.13",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.12",
+      "identifier": "jinsb-release-1.0.12",
+      "caption": "NetHUD: the line at the top no longer disappears after locking the phone (#57)",
+      "date": "2026-12-31T02:14:20Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.12",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 1.0.11",
+      "identifier": "jinsb-release-1.0.11",
+      "caption": "Script tweaks from sources that draw with colors or paths (for example DuoBar) crashed SpringBoard on newer iPhones. That was a bug in jinsb, fixed",
+      "date": "2026-12-30T23:26:52Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/1.0.11",
+      "appID": "com.34306.jinsb"
+    },
+    {
       "title": "jinsb 1.0.10",
       "identifier": "jinsb-release-1.0.10",
       "caption": "Fixes a SpringBoard crash that came with 1.0.9: with MilkyWay on, it could happen when unlocking the phone",
       "date": "2026-12-30T22:46:39Z",
       "tintColor": "#6B46C1",
       "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
-      "notify": true,
+      "notify": false,
       "url": "https://github.com/34306/jinsb/releases/tag/1.0.10",
       "appID": "com.34306.jinsb"
     },
@@ -253,4 +353,3 @@
     }
   ]
 }
-
