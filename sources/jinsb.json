@@ -21,12 +21,39 @@
       "tintColor": "#6B46C1",
       "category": "utilities",
       "beta": false,
-      "version": "2.2.2",
-      "versionDate": "2026-12-31T17:07:03Z",
-      "versionDescription": "• Fixed a respring when a tweak links two views after one of them was removed (#99)\n• Apps tab: correct message for apps that come with iOS (#101)\nTested on iPhone Duo: injection, and the call that caused the respring. Not tested: DuoBar Capsule itself over several hours.",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2.2/jinsb.ipa",
-      "size": 3722018,
+      "version": "2.3.2",
+      "versionDate": "2026-12-31T22:20:58Z",
+      "versionDescription": "• KeyboardStyle: fixed keys that did not type with the Picture and Colour looks (#109). The Black look was not affected.\n• KeyboardStyle: the picture also covers the row of suggestions.\nTested on iPhone Duo (iOS 27.1), cover display: typing works with Picture and Colour. Not tested: other iPhones, the inner display, the row of suggestions.",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
+      "size": 3764999,
       "versions": [
+        {
+          "version": "2.3.2",
+          "date": "2026-12-31T22:20:58Z",
+          "localizedDescription": "• KeyboardStyle: fixed keys that did not type with the Picture and Colour looks (#109). The Black look was not affected.\n• KeyboardStyle: the picture also covers the row of suggestions.\nTested on iPhone Duo (iOS 27.1), cover display: typing works with Picture and Colour. Not tested: other iPhones, the inner display, the row of suggestions.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
+          "size": 3764999,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-12-31T21:05:12Z",
+          "localizedDescription": "• KeyboardStyle: fixed \"The keyboard could not be prepared\" / \"no usable the app thread\", which kept every look from working on some iPhones (#108).\nTested on iPhone Duo (iOS 27.1): the keyboard still gets its look. The iPhone from the report was not available, so the fix itself is not tested there.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.1/jinsb.ipa",
+          "size": 3764559,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-12-31T18:06:30Z",
+          "localizedDescription": "New tweaks (off by default: turn them on in the Tweaks tab, then Inject)\n• KeyboardStyle: black keyboard, or a picture or colour behind the keys, in all apps. Put pictures into jinsb/Keyboard in the Files app.\n• Fonts: another font for SpringBoard, no system file is changed. Pick one that iOS has, or put a ttf / otf into jinsb/Fonts in the Files app.\nFonts changes labels on the lock screen, in notifications and in the status bar. Apps, message text in notifications, the big lock screen clock and widgets keep their font.\nTested on iPhone Duo (iOS 27.1), cover display: keyboard in jinsb and Messages, dark and light; fonts on the lock screen and status bar. Not tested: other iPhones, the inner display, landscape, icon names.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.0/jinsb.ipa",
+          "size": 3764248,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
         {
           "version": "2.2.2",
           "date": "2026-12-31T17:07:03Z",
@@ -284,13 +311,46 @@
   ],
   "news": [
     {
+      "title": "jinsb 2.3.2",
+      "identifier": "jinsb-release-2.3.2",
+      "caption": "KeyboardStyle: fixed keys that did not type with the Picture and Colour looks (#109). The Black look was not affected.",
+      "date": "2026-12-31T22:20:58Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": true,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.3.2",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 2.3.1",
+      "identifier": "jinsb-release-2.3.1",
+      "caption": "KeyboardStyle: fixed \"The keyboard could not be prepared\" / \"no usable the app thread\", which kept every look from working on some iPhones (#108).",
+      "date": "2026-12-31T21:05:12Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.3.1",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 2.3.0",
+      "identifier": "jinsb-release-2.3.0",
+      "caption": "New tweaks (off by default: turn them on in the Tweaks tab, then Inject)",
+      "date": "2026-12-31T18:06:30Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.3.0",
+      "appID": "com.34306.jinsb"
+    },
+    {
       "title": "jinsb 2.2.2",
       "identifier": "jinsb-release-2.2.2",
       "caption": "Fixed a respring when a tweak links two views after one of them was removed (#99)",
       "date": "2026-12-31T17:07:03Z",
       "tintColor": "#6B46C1",
       "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
-      "notify": true,
+      "notify": false,
       "url": "https://github.com/34306/jinsb/releases/tag/2.2.2",
       "appID": "com.34306.jinsb"
     },
