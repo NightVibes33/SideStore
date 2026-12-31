@@ -1,6 +1,11 @@
 name: Refresh jinsb SideStore source
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-jinsb-sidestore-source.yml"
+      - "scripts/generate_jinsb_sidestore_source.py"
   release:
     types: [published]
   schedule:
