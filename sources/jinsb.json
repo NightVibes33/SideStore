@@ -21,12 +21,93 @@
       "tintColor": "#6B46C1",
       "category": "utilities",
       "beta": false,
-      "version": "2.0",
-      "versionDate": "2026-12-31T03:48:21Z",
-      "versionDescription": "• Tweaks inside apps: tap Inject on the Log tab, then choose the app in the Apps tab and tap Inject there. It lasts until the app is closed\n• Included: Facebook Plus Lite, YouTube Lite, X Lite and TikTok Lite (no ads)\n• The injection no longer freezes and reboots the phone when iOS asks for the CPU time of jinsb at the wrong moment. Earlier versions can do that, please update\n• The log no longer fills up with the same line, and starts again at 4 MB (#65)\nDo not close jinsb while it is injecting: the next injection can then reboot the phone.\nTested on iPhone Duo (27.1): injection, also with that freeze provoked on purpose, and entering the four apps from a cold start.\nApp versions: Facebook 590.1, YouTube 21.50.4, X 12.52, TikTok 48.2.\nNot tested: other devices and iOS versions, ads in the middle of YouTube videos, YouTube in the background, Facebook stories.",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
-      "size": 3742502,
+      "version": "2.1.2",
+      "versionDate": "2026-12-31T11:48:39Z",
+      "versionDescription": "• ClipLog: copying in an app could freeze the keyboard and restart SpringBoard. Fixed.\n• ClipLog: iOS may ask \"Allow Paste\" when you copy in an app; the copy is only saved if you allow it.\n• The log says when jinsb runs inside another app (LiveContainer), which does not work.\nTested on an iPhone Duo: injection, copying from an app (no freeze, iOS asks), text history. Not tested: saving after \"Allow Paste\", other devices.\nUnsigned, sign it with your own tool.",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1.2/jinsb.ipa",
+      "size": 3830075,
       "versions": [
+        {
+          "version": "2.1.2",
+          "date": "2026-12-31T11:48:39Z",
+          "localizedDescription": "• ClipLog: copying in an app could freeze the keyboard and restart SpringBoard. Fixed.\n• ClipLog: iOS may ask \"Allow Paste\" when you copy in an app; the copy is only saved if you allow it.\n• The log says when jinsb runs inside another app (LiveContainer), which does not work.\nTested on an iPhone Duo: injection, copying from an app (no freeze, iOS asks), text history. Not tested: saving after \"Allow Paste\", other devices.\nUnsigned, sign it with your own tool.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1.2/jinsb.ipa",
+          "size": 3830075,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2026-12-31T10:31:55Z",
+          "localizedDescription": "Fixes, ClipLog\n• the keyboard swipe and the list now work in landscape and on the iPhone Duo's inner display\n• tapping an entry pastes it (in 2.1 it was only copied); iOS may ask \"Allow Paste\"\n• a picked image is copied without its file address\nTested on iPhone Duo, iOS 27.1: swipe on the outer display and on the inner display upright, list in landscape, pasting text in Spotlight, copying an image again.\nNot tested: pasting an image into an app, other devices.\nKnown: with \"Slide to Type\" on, the swipe can also write a word.\nUnsigned, sign it with your own tool.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1.1/jinsb.ipa",
+          "size": 3823799,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "2.1",
+          "date": "2026-12-31T10:16:41Z",
+          "localizedDescription": "Fixes\n• always() in script tweaks could crash apps such as WeChat (#79)\n• NetHUD, one line: the colour could stay white on a white background (#82)\n• Atria: switches to show the icon names (#75)\n• the trash button in the Log tab now writes the free space to the log after 1, 3, 5 and 10 minutes\nNew tweaks, off by default\n• ClipLog: history of copied text and images, long swipe up on the keyboard to open it\n• RealActionButton: one press and two presses of the Action button, holding it stays as in iOS\n• Themes: icon themes in the SnowBoard / Anemone format, put them in Files > jinsb > Themes\nTested on iPhone Duo, iOS 27.1: injection, ClipLog (keyboard swipe, text and image history), Themes on the home screen and in the dock, Atria switches.\nNot tested: the #79 fix in WeChat, the #82 case in X, ClipLog's automatic paste, RealActionButton on a phone with an Action button, other devices.\nUnsigned, sign it with your own tool.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1/jinsb.ipa",
+          "size": 3818325,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "2.0.6",
+          "date": "2026-12-31T09:28:25Z",
+          "localizedDescription": "• Battery: with the phone idle, jinsb woke the processor about 2600 times a second, now about 20. It uses about half the CPU time it did, and the timers of tweaks stop while the display is off.\n• iOS should end jinsb in the background much less often: it is now protected like the app on screen and ranks just below it when memory runs short. Closing it in the app switcher still removes the tweaks.\n• The display no longer stays on while jinsb is open.\nTested on an iPhone Duo (27.1): several SpringBoard injections, YouTube, display off and on. Not tested: battery percentage over a whole day, and a phone that is really short of memory. No other device was tested.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.6/jinsb.ipa",
+          "size": 3770707,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "2.0.5",
+          "date": "2026-12-31T08:47:06Z",
+          "localizedDescription": "• Freeze and restart while injecting, mostly into apps, on 27.0.1: the injection held a kernel lock for 2 to 8 seconds, and the phone froze when an app went to the background in that time. It should now be well under a second.\nTested on an iPhone Duo (27.1): three SpringBoard injections and YouTube. The Duo never had the long lock time, so this is not tested on a device that had the freeze. If it still happens, please send the log and the panic-full file.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.5/jinsb.ipa",
+          "size": 3759493,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "2.0.4",
+          "date": "2026-12-31T08:31:51Z",
+          "localizedDescription": "• Atria: it left the App Library without a layout when the tweak started after SpringBoard, which is always the case here. The logs of a SpringBoard crash with the Atria editor end at this point.\nTested on an iPhone Duo (27.1): one injection, App Library opened. The crash itself did not happen on the Duo before the fix, so please send the log if Atria still crashes.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.4/jinsb.ipa",
+          "size": 3759769,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "2.0.3",
+          "date": "2026-12-31T08:16:31Z",
+          "localizedDescription": "• New trash button in the Log tab: iOS deletes the files that injections with 2.0 and older left in System Data. Tap Inject first, then the button. It can take several minutes, and the free space only starts to grow after a while.\nTested on an iPhone Duo (27.1): about 8 GB came back in 8 minutes. Not tested on other devices or iOS versions. The cleanup was started by a test command there, not by a tap on the button.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.3/jinsb.ipa",
+          "size": 3759777,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-12-31T07:52:51Z",
+          "localizedDescription": "• App injection into WeChat: 2.0.1 looked in the wrong place on A15 to A18 devices, fixed. Still not tested with WeChat, please send the log if it fails.\nEverything else is the same as 2.0.1. Tested on an iPhone Duo: one SpringBoard injection, YouTube and X.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.2/jinsb.ipa",
+          "size": 3755136,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-12-31T07:37:35Z",
+          "localizedDescription": "• System Data no longer grows with every injection: iOS kept a copy of every model jinsb loads, these are now removed after each run. Measured on an iPhone Duo, 3 injections: 281 MB before, 10 MB now.\n• Copies left by older versions are not removed by this update: iOS protects that folder. They look purgeable (iOS should free them when space is needed), but I have not seen it happen yet.\n• App injection: apps that get the system libraries at their own address (WeChat). Not tested with WeChat yet.\n• Early iOS 27.0 betas: injection stopped at the first step (iPhone 13, 24A5380h). Not tested on that device.\n• 2nd: the clock and date no longer turn large.\nTested on an iPhone Duo: 6 SpringBoard injections, Facebook, YouTube, TikTok and X entered cold.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0.1/jinsb.ipa",
+          "size": 3753878,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
         {
           "version": "2.0",
           "date": "2026-12-31T03:48:21Z",
@@ -176,13 +257,112 @@
   ],
   "news": [
     {
+      "title": "jinsb 2.1.2",
+      "identifier": "jinsb-release-2.1.2",
+      "caption": "ClipLog: copying in an app could freeze the keyboard and restart SpringBoard. Fixed.",
+      "date": "2026-12-31T11:48:39Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": true,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.1.2",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 2.1.1",
+      "identifier": "jinsb-release-2.1.1",
+      "caption": "Fixes, ClipLog",
+      "date": "2026-12-31T10:31:55Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.1.1",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 2.1",
+      "identifier": "jinsb-release-2.1",
+      "caption": "Fixes",
+      "date": "2026-12-31T10:16:41Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.1",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 2.0.6",
+      "identifier": "jinsb-release-2.0.6",
+      "caption": "Battery: with the phone idle, jinsb woke the processor about 2600 times a second, now about 20. It uses about half the CPU time it did, and the timers of tweaks stop while the…",
+      "date": "2026-12-31T09:28:25Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.0.6",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 2.0.5",
+      "identifier": "jinsb-release-2.0.5",
+      "caption": "Freeze and restart while injecting, mostly into apps, on 27.0.1: the injection held a kernel lock for 2 to 8 seconds, and the phone froze when an app went to the background in…",
+      "date": "2026-12-31T08:47:06Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.0.5",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 2.0.4",
+      "identifier": "jinsb-release-2.0.4",
+      "caption": "Atria: it left the App Library without a layout when the tweak started after SpringBoard, which is always the case here. The logs of a SpringBoard crash with the Atria editor…",
+      "date": "2026-12-31T08:31:51Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.0.4",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 2.0.3",
+      "identifier": "jinsb-release-2.0.3",
+      "caption": "New trash button in the Log tab: iOS deletes the files that injections with 2.0 and older left in System Data. Tap Inject first, then the button. It can take several minutes,…",
+      "date": "2026-12-31T08:16:31Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.0.3",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 2.0.2",
+      "identifier": "jinsb-release-2.0.2",
+      "caption": "App injection into WeChat: 2.0.1 looked in the wrong place on A15 to A18 devices, fixed. Still not tested with WeChat, please send the log if it fails.",
+      "date": "2026-12-31T07:52:51Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.0.2",
+      "appID": "com.34306.jinsb"
+    },
+    {
+      "title": "jinsb 2.0.1",
+      "identifier": "jinsb-release-2.0.1",
+      "caption": "2nd: the clock and date no longer turn large.",
+      "date": "2026-12-31T07:37:35Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": false,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.0.1",
+      "appID": "com.34306.jinsb"
+    },
+    {
       "title": "jinsb 2.0",
       "identifier": "jinsb-release-2.0",
       "caption": "Tweaks inside apps: tap Inject on the Log tab, then choose the app in the Apps tab and tap Inject there. It lasts until the app is closed",
       "date": "2026-12-31T03:48:21Z",
       "tintColor": "#6B46C1",
       "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
-      "notify": true,
+      "notify": false,
       "url": "https://github.com/34306/jinsb/releases/tag/2.0",
       "appID": "com.34306.jinsb"
     },
