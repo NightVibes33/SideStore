@@ -1,27 +1,26 @@
 name: Refresh jinsb SideStore source
 
 on:
+  workflow_call:
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
       - ".github/workflows/update-jinsb-sidestore-source.yml"
+      - ".github/workflows/jinsb-source-timer.yml"
       - "scripts/generate_jinsb_sidestore_source.py"
-  release:
-    types: [published]
-  schedule:
-    - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
-  workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
   group: refresh-jinsb-sidestore-source
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   refresh:
     runs-on: ubuntu-24.04
+    timeout-minutes: 5
     steps:
       - name: Check out the default branch
         uses: actions/checkout@v4
@@ -55,3 +54,19 @@ jobs:
           git add sources/jinsb.json
           git commit -m "chore: refresh jinsb SideStore source"
           git push origin "HEAD:$DEFAULT_BRANCH"
+
+      - name: Report the published source
+        if: success()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          import os
+          from pathlib import Path
+          source = json.loads(Path("sources/jinsb.json").read_text())
+          app = source["apps"][0]
+          print("## jinsb source refresh")
+          print(f"Trigger: {os.environ['GITHUB_EVENT_NAME']}")
+          print(f"Published version: {app['versions'][0]['version']}")
+          print(f"Versions: {len(app['versions'])}; news items: {len(source['news'])}")
+          print(f"Source: {source['sourceURL']}")
+          PY

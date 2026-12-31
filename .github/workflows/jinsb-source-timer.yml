@@ -1,0 +1,13 @@
+name: Scheduled jinsb source refresh
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    uses: ./.github/workflows/update-jinsb-sidestore-source.yml
