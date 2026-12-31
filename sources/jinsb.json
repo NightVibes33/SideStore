@@ -21,12 +21,21 @@
       "tintColor": "#6B46C1",
       "category": "utilities",
       "beta": false,
-      "version": "2.1.2",
-      "versionDate": "2026-12-31T11:48:39Z",
-      "versionDescription": "• ClipLog: copying in an app could freeze the keyboard and restart SpringBoard. Fixed.\n• ClipLog: iOS may ask \"Allow Paste\" when you copy in an app; the copy is only saved if you allow it.\n• The log says when jinsb runs inside another app (LiveContainer), which does not work.\nTested on an iPhone Duo: injection, copying from an app (no freeze, iOS asks), text history. Not tested: saving after \"Allow Paste\", other devices.\nUnsigned, sign it with your own tool.",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.1.2/jinsb.ipa",
-      "size": 3830075,
+      "version": "2.2",
+      "versionDate": "2026-12-31T13:26:23Z",
+      "versionDescription": "• Fixed: injection failed with \"no process layout for this kernel\" after iOS had emptied the app's caches. The kernelcache is now downloaded again.\n• New: \"Inject\" action for the Shortcuts app, it starts the tweaks without opening jinsb.\n• New: inject on launch and return to the Home Screen (gear on the Log tab, both off by default). Thanks to @Jond-ie.\n• Atria: switches for the welcome text and the weather icon.\nTested on an iPhone Duo: injection with emptied caches, injection in the background, inject on launch, the welcome text switch. Not tested: the action from inside the Shortcuts app, other devices.\nUnsigned, sign it with your own tool.",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2/jinsb.ipa",
+      "size": 3708668,
       "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-31T13:26:23Z",
+          "localizedDescription": "• Fixed: injection failed with \"no process layout for this kernel\" after iOS had emptied the app's caches. The kernelcache is now downloaded again.\n• New: \"Inject\" action for the Shortcuts app, it starts the tweaks without opening jinsb.\n• New: inject on launch and return to the Home Screen (gear on the Log tab, both off by default). Thanks to @Jond-ie.\n• Atria: switches for the welcome text and the weather icon.\nTested on an iPhone Duo: injection with emptied caches, injection in the background, inject on launch, the welcome text switch. Not tested: the action from inside the Shortcuts app, other devices.\nUnsigned, sign it with your own tool.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.2/jinsb.ipa",
+          "size": 3708668,
+          "minOSVersion": "27.0",
+          "maxOSVersion": "27.2.1"
+        },
         {
           "version": "2.1.2",
           "date": "2026-12-31T11:48:39Z",
@@ -257,13 +266,24 @@
   ],
   "news": [
     {
+      "title": "jinsb 2.2",
+      "identifier": "jinsb-release-2.2",
+      "caption": "Fixed: injection failed with \"no process layout for this kernel\" after iOS had emptied the app's caches. The kernelcache is now downloaded again.",
+      "date": "2026-12-31T13:26:23Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": true,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.2",
+      "appID": "com.34306.jinsb"
+    },
+    {
       "title": "jinsb 2.1.2",
       "identifier": "jinsb-release-2.1.2",
       "caption": "ClipLog: copying in an app could freeze the keyboard and restart SpringBoard. Fixed.",
       "date": "2026-12-31T11:48:39Z",
       "tintColor": "#6B46C1",
       "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
-      "notify": true,
+      "notify": false,
       "url": "https://github.com/34306/jinsb/releases/tag/2.1.2",
       "appID": "com.34306.jinsb"
     },
