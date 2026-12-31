@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
 from datetime import datetime
@@ -20,13 +21,14 @@ NEWS_IMAGE_URL = "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_ho
 
 def fetch_releases() -> list[dict]:
     url = f"https://api.github.com/repos/{REPOSITORY}/releases?per_page=100"
-    request = Request(
-        url,
-        headers={
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "jinsb-sidestore-source-generator",
-        },
-    )
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "jinsb-sidestore-source-generator",
+    }
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token.strip()}"
+    request = Request(url, headers=headers)
     with urlopen(request, timeout=30) as response:
         return json.load(response)
 
@@ -111,11 +113,12 @@ def build_source(releases: list[dict], source_url: str, bundle_id: str) -> dict:
     versions = [
         {
             "version": version,
+            "buildVersion": "1",
             "date": release["published_at"],
             "localizedDescription": description,
             "downloadURL": asset["browser_download_url"],
             "size": asset["size"],
-            "minOSVersion": "27.0",
+            "minOSVersion": "26.5",
             "maxOSVersion": "27.2.1",
         }
         for release, asset, version, description in published
