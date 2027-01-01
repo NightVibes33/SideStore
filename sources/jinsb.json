@@ -21,12 +21,22 @@
       "tintColor": "#6B46C1",
       "category": "utilities",
       "beta": false,
-      "version": "2.5.0",
-      "versionDate": "2027-01-01T08:31:02Z",
-      "versionDescription": "• ClipLog: new setting \"When iOS asks to allow the paste\": show the question, always allow, or never allow. With \"never\", copies iOS asks about are not saved.\n• ClipLog: the list is saved again after jinsb was updated without a respring (open jinsb once after the update). Same change for Themes.\n• When SpringBoard crashes while a script tweak is calling something, jinsb names that tweak the next time it is opened. Thanks @Jond-ie (#103). Compiled tweaks (MilkyWay, Atria, ...) are not named.\n• Updates and Update All for sources, tidier Tweaks page, device and iOS build in the log (#104).\n• Shortcuts action for a tweak's setting, setPref() for scripts (#112).\nRespring once after updating, then inject.\nTested on iPhone Duo, iOS 27.1: injection, the three ClipLog choices, ClipLog's list after an update, the crash message.\nNot tested: other devices, the Themes change, Update All, the Shortcuts action.\nKnown: pasting an image from ClipLog automatically does not work for one user (#128); I could not reproduce it.",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.5.0/jinsb.ipa",
-      "size": 4084382,
+      "version": "2.6.0",
+      "versionDate": "2027-01-01T09:00:08Z",
+      "versionDescription": "• Large sources work: a source list may now be up to 64 MB (8 MB before, sources with several hundred tweaks failed with \"the file is too large\").\n• Search: all sources, one source, and the installed tweaks. It looks at name, author, section and description.\n• Long lists load their icons in the background and read installed tweaks less often.\n• A source whose repo.json has a mistake now says what is wrong and where.\nTested on iPhone Duo, iOS 27.1: a source with 450 tweaks (160 KB and 23 MB lists), installing from it, the three searches, injection.\nNot tested: other devices.",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+      "size": 4102203,
       "versions": [
+        {
+          "version": "2.6.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T09:00:08Z",
+          "localizedDescription": "• Large sources work: a source list may now be up to 64 MB (8 MB before, sources with several hundred tweaks failed with \"the file is too large\").\n• Search: all sources, one source, and the installed tweaks. It looks at name, author, section and description.\n• Long lists load their icons in the background and read installed tweaks less often.\n• A source whose repo.json has a mistake now says what is wrong and where.\nTested on iPhone Duo, iOS 27.1: a source with 450 tweaks (160 KB and 23 MB lists), installing from it, the three searches, injection.\nNot tested: other devices.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.6.0/jinsb.ipa",
+          "size": 4102203,
+          "minOSVersion": "26.5",
+          "maxOSVersion": "27.2.1"
+        },
         {
           "version": "2.5.0",
           "buildVersion": "1",
@@ -362,13 +372,24 @@
   ],
   "news": [
     {
+      "title": "jinsb 2.6.0",
+      "identifier": "jinsb-release-2.6.0",
+      "caption": "Large sources work: a source list may now be up to 64 MB (8 MB before, sources with several hundred tweaks failed with \"the file is too large\").",
+      "date": "2027-01-01T09:00:08Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": true,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.6.0",
+      "appID": "com.34306.jinsb"
+    },
+    {
       "title": "jinsb 2.5.0",
       "identifier": "jinsb-release-2.5.0",
       "caption": "ClipLog: new setting \"When iOS asks to allow the paste\": show the question, always allow, or never allow. With \"never\", copies iOS asks about are not saved.",
       "date": "2027-01-01T08:31:02Z",
       "tintColor": "#6B46C1",
       "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
-      "notify": true,
+      "notify": false,
       "url": "https://github.com/34306/jinsb/releases/tag/2.5.0",
       "appID": "com.34306.jinsb"
     },
