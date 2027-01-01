@@ -21,12 +21,22 @@
       "tintColor": "#6B46C1",
       "category": "utilities",
       "beta": false,
-      "version": "2.3.2",
-      "versionDate": "2026-12-31T22:20:58Z",
-      "versionDescription": "• KeyboardStyle: fixed keys that did not type with the Picture and Colour looks (#109). The Black look was not affected.\n• KeyboardStyle: the picture also covers the row of suggestions.\nTested on iPhone Duo (iOS 27.1), cover display: typing works with Picture and Colour. Not tested: other iPhones, the inner display, the row of suggestions.",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
-      "size": 3764999,
+      "version": "2.4.0",
+      "versionDate": "2027-01-01T05:08:17Z",
+      "versionDescription": "• 2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed, until the next respring (#107 by @ezzuldinSt).\n• MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).\n• ClipLog: new switch to save only when the list is opened, for those who get the paste prompt at every copy.\n• Atria: icon names are hidden with the grid's own setting.\n• Sources: the same source can't be added twice, clearer note for a tweak that is off (from #104 by @Jond-ie).\n• LabelFade: no invisible names when no opacity was set (#53 by @Beey1234567).\nTested on iPhone Duo, iOS 27.1 (outer screen): injection, 2nd staying after jinsb is closed, typing in a MilkyWay window (Safari), minimise, restore, close.\nNot tested: the other tweaks after jinsb is closed, MilkyWay on iPad, in landscape and on the inner screen, the new ClipLog switch.\nKnown: when a MilkyWay window is minimised while typing, the keyboard stays until the window is opened again or closed.\nNetHUD still needs jinsb open when its readout is beside the bell. Unsigned: sign it with your own tool.",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+      "size": 3972490,
       "versions": [
+        {
+          "version": "2.4.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T05:08:17Z",
+          "localizedDescription": "• 2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed, until the next respring (#107 by @ezzuldinSt).\n• MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).\n• ClipLog: new switch to save only when the list is opened, for those who get the paste prompt at every copy.\n• Atria: icon names are hidden with the grid's own setting.\n• Sources: the same source can't be added twice, clearer note for a tweak that is off (from #104 by @Jond-ie).\n• LabelFade: no invisible names when no opacity was set (#53 by @Beey1234567).\nTested on iPhone Duo, iOS 27.1 (outer screen): injection, 2nd staying after jinsb is closed, typing in a MilkyWay window (Safari), minimise, restore, close.\nNot tested: the other tweaks after jinsb is closed, MilkyWay on iPad, in landscape and on the inner screen, the new ClipLog switch.\nKnown: when a MilkyWay window is minimised while typing, the keyboard stays until the window is opened again or closed.\nNetHUD still needs jinsb open when its readout is beside the bell. Unsigned: sign it with your own tool.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
+          "size": 3972490,
+          "minOSVersion": "26.5",
+          "maxOSVersion": "27.2.1"
+        },
         {
           "version": "2.3.2",
           "buildVersion": "1",
@@ -342,13 +352,24 @@
   ],
   "news": [
     {
+      "title": "jinsb 2.4.0",
+      "identifier": "jinsb-release-2.4.0",
+      "caption": "MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).",
+      "date": "2027-01-01T05:08:17Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": true,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.4.0",
+      "appID": "com.34306.jinsb"
+    },
+    {
       "title": "jinsb 2.3.2",
       "identifier": "jinsb-release-2.3.2",
       "caption": "KeyboardStyle: fixed keys that did not type with the Picture and Colour looks (#109). The Black look was not affected.",
       "date": "2026-12-31T22:20:58Z",
       "tintColor": "#6B46C1",
       "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
-      "notify": true,
+      "notify": false,
       "url": "https://github.com/34306/jinsb/releases/tag/2.3.2",
       "appID": "com.34306.jinsb"
     },
