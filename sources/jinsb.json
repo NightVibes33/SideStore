@@ -21,12 +21,22 @@
       "tintColor": "#6B46C1",
       "category": "utilities",
       "beta": false,
-      "version": "2.4.0",
-      "versionDate": "2027-01-01T05:08:17Z",
-      "versionDescription": "• 2nd, ClipLog, RealActionButton and Themes keep running after jinsb is closed, until the next respring (#107 by @ezzuldinSt).\n• MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).\n• ClipLog: new switch to save only when the list is opened, for those who get the paste prompt at every copy.\n• Atria: icon names are hidden with the grid's own setting.\n• Sources: the same source can't be added twice, clearer note for a tweak that is off (from #104 by @Jond-ie).\n• LabelFade: no invisible names when no opacity was set (#53 by @Beey1234567).\nTested on iPhone Duo, iOS 27.1 (outer screen): injection, 2nd staying after jinsb is closed, typing in a MilkyWay window (Safari), minimise, restore, close.\nNot tested: the other tweaks after jinsb is closed, MilkyWay on iPad, in landscape and on the inner screen, the new ClipLog switch.\nKnown: when a MilkyWay window is minimised while typing, the keyboard stays until the window is opened again or closed.\nNetHUD still needs jinsb open when its readout is beside the bell. Unsigned: sign it with your own tool.",
-      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.4.0/jinsb.ipa",
-      "size": 3972490,
+      "version": "2.5.0",
+      "versionDate": "2027-01-01T08:31:02Z",
+      "versionDescription": "• ClipLog: new setting \"When iOS asks to allow the paste\": show the question, always allow, or never allow. With \"never\", copies iOS asks about are not saved.\n• ClipLog: the list is saved again after jinsb was updated without a respring (open jinsb once after the update). Same change for Themes.\n• When SpringBoard crashes while a script tweak is calling something, jinsb names that tweak the next time it is opened. Thanks @Jond-ie (#103). Compiled tweaks (MilkyWay, Atria, ...) are not named.\n• Updates and Update All for sources, tidier Tweaks page, device and iOS build in the log (#104).\n• Shortcuts action for a tweak's setting, setPref() for scripts (#112).\nRespring once after updating, then inject.\nTested on iPhone Duo, iOS 27.1: injection, the three ClipLog choices, ClipLog's list after an update, the crash message.\nNot tested: other devices, the Themes change, Update All, the Shortcuts action.\nKnown: pasting an image from ClipLog automatically does not work for one user (#128); I could not reproduce it.",
+      "downloadURL": "https://github.com/34306/jinsb/releases/download/2.5.0/jinsb.ipa",
+      "size": 4084382,
       "versions": [
+        {
+          "version": "2.5.0",
+          "buildVersion": "1",
+          "date": "2027-01-01T08:31:02Z",
+          "localizedDescription": "• ClipLog: new setting \"When iOS asks to allow the paste\": show the question, always allow, or never allow. With \"never\", copies iOS asks about are not saved.\n• ClipLog: the list is saved again after jinsb was updated without a respring (open jinsb once after the update). Same change for Themes.\n• When SpringBoard crashes while a script tweak is calling something, jinsb names that tweak the next time it is opened. Thanks @Jond-ie (#103). Compiled tweaks (MilkyWay, Atria, ...) are not named.\n• Updates and Update All for sources, tidier Tweaks page, device and iOS build in the log (#104).\n• Shortcuts action for a tweak's setting, setPref() for scripts (#112).\nRespring once after updating, then inject.\nTested on iPhone Duo, iOS 27.1: injection, the three ClipLog choices, ClipLog's list after an update, the crash message.\nNot tested: other devices, the Themes change, Update All, the Shortcuts action.\nKnown: pasting an image from ClipLog automatically does not work for one user (#128); I could not reproduce it.",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.5.0/jinsb.ipa",
+          "size": 4084382,
+          "minOSVersion": "26.5",
+          "maxOSVersion": "27.2.1"
+        },
         {
           "version": "2.4.0",
           "buildVersion": "1",
@@ -352,13 +362,24 @@
   ],
   "news": [
     {
+      "title": "jinsb 2.5.0",
+      "identifier": "jinsb-release-2.5.0",
+      "caption": "ClipLog: new setting \"When iOS asks to allow the paste\": show the question, always allow, or never allow. With \"never\", copies iOS asks about are not saved.",
+      "date": "2027-01-01T08:31:02Z",
+      "tintColor": "#6B46C1",
+      "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
+      "notify": true,
+      "url": "https://github.com/34306/jinsb/releases/tag/2.5.0",
+      "appID": "com.34306.jinsb"
+    },
+    {
       "title": "jinsb 2.4.0",
       "identifier": "jinsb-release-2.4.0",
       "caption": "MilkyWay: the keyboard works in a window, buttons and name are in line (keyboard method found by @not-nullptr, #116).",
       "date": "2027-01-01T05:08:17Z",
       "tintColor": "#6B46C1",
       "imageURL": "https://raw.githubusercontent.com/34306/jinsb/main/docs/duo_home.jpg",
-      "notify": true,
+      "notify": false,
       "url": "https://github.com/34306/jinsb/releases/tag/2.4.0",
       "appID": "com.34306.jinsb"
     },
